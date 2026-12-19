@@ -36,7 +36,8 @@ polynomial facts used by the non-existence theorems:
   (`exists_minimal_solution`, `infinity_obstruction`, `point_obstruction`);
 - the Wronskian constraint for `n ≤ 2p` and for `n = 9`, `p = 3`
   (`wronskianRigid_of_le_two_mul`, `wronskianRigid_nine`);
-- the resulting dichotomy for cube-zero functionals (`core_dichotomy`).
+- the resulting dichotomy for cube-zero functionals under `1 ≤ n`, `(n : F) = 0`,
+  `SplitsInPowers F n`, and `WronskianRigid F n` (`core_dichotomy`).
 -/
 
 @[expose] public section
@@ -1053,7 +1054,8 @@ def SplitsInPowers (F : Type) [Field F] (n : ℕ) : Prop :=
     ∃ (p : ℕ) (ρ σ : F), n = 2 * p ∧ ρ ≠ σ ∧
       (X ^ n + C κ : F[X]) = (X - C ρ) ^ p * (X - C σ) ^ p
 
-/-- If `catMap n lam` is cube-zero on degree `< n`, then either `lam` kills degree `< n`, or
+/-- For `n ≥ 1` with `(n : F) = 0`, `SplitsInPowers F n`, and `WronskianRigid F n`, if
+`catMap n lam` is cube-zero on degree `< n`, then either `lam` kills degree `< n`, or
 `lam` kills `(X^n + κ) h` for some `κ` and all `deg h ≤ n - 2`. -/
 theorem core_dichotomy {n : ℕ} (hn : 1 ≤ n) (hn0 : (n : F) = 0) (lam : F[X] →ₗ[F] F)
     (h3 : ∀ f ∈ degreeLT F n, catMap n lam (catMap n lam (catMap n lam f)) = 0)

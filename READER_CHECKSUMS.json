@@ -4,11 +4,213 @@
   "files": [
     {
       "path": "README.md",
-      "source_sha256": "e76bb5cbdf93952c11975f20f53bf88b1620cc88bc24f64a37085fc0decd4565",
+      "source_sha256": "456ff29c445ec822ce01c3af409af296c3ba033c088a7a40bddc438faf18f83e",
       "source_lines": 66,
-      "reader_sha256": "de680fa68f249a2217d8a959f0584595314a57a228511b43fbcffc46ad61aa15",
+      "reader_sha256": "fb43fddb2f12f9e547afcded649672cffdee9c6ce826081a204084dd0ea413a1",
       "reader_lines": 68,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "ToeplitzCubeZeroE3/Apolar.lean",
+      "source_sha256": "676156be730ba98a2fc465fb4c834768dbfe46489fc0feaea8a249e695768bcc",
+      "source_lines": 1144,
+      "reader_sha256": "676156be730ba98a2fc465fb4c834768dbfe46489fc0feaea8a249e695768bcc",
+      "reader_lines": 1144,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2d4b31f46bdd39b58b106b63effa69439729312a6b5619e72855d9d60e8c6e54",
+      "dossier_code_sha256": "ff1d2506c6a71584a7a7e486686703993e25163852a865bf0acd06467acd7366",
+      "dossier_doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "mod_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "mod_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          366,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "mod_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          538,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          644,
+          false,
+          "decl_doc"
+        ],
+        [
+          677,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "mod_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          776,
+          false,
+          "decl_doc"
+        ],
+        [
+          909,
+          false,
+          "mod_doc"
+        ],
+        [
+          909,
+          false,
+          "decl_doc"
+        ],
+        [
+          913,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "ToeplitzCubeZeroE3/fidelity-packet-record.json",
@@ -22,15 +224,15 @@
       "path": "ToeplitzCubeZeroE3/fidelity.json",
       "source_sha256": "4824b990943007a94d36fdabca85045092229b055cc6ffddecac93068393294a",
       "source_lines": 324,
-      "reader_sha256": "5734d94395f301b0f6ae94dca6b5c1cb82583a3a140117d31ab62fa18ea5ba38",
-      "reader_lines": 234,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "d7c6cd020aa518039c1f2576589fb01c5d3fb51c552f07bf89a6036101e4ebaa",
+      "reader_lines": 235,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "ToeplitzCubeZeroE3/receipt.json",
-      "source_sha256": "5dc4faf4808e5131ddd366b187584263f7c26526563779139fc227b9efe22372",
-      "source_lines": 1948,
-      "reader_sha256": "7924d91fe9d91bd9cfe075a6c716ab4b0165181e9d044c874d3d4aaa855c67b7",
+      "source_sha256": "8d0a522a77e33886ef4918805fbc65cbc8fd2d952e45cffcf0407b5024acee25",
+      "source_lines": 1958,
+      "reader_sha256": "66f2330e82de441793c44da8585d9995b23633cd9eabceca2512dcca33cad792",
       "reader_lines": 1719,
       "summary": "standalone reader metadata export"
     },

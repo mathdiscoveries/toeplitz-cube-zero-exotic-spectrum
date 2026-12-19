@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "ToeplitzCubeZeroE3",
   "spec_module": "Challenge",
-  "sources_sha256": "8bc2876badbfe2fe2ceaa450a0a9bcda34f77717714542a18b00e4feadac7e51",
+  "sources_sha256": "8293b814484cd94af36825e76fcac3d3f8652d1b35c4f92109f31844be3e6f07",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -230,5 +230,6 @@
       "kind": "nat_truncating_sub",
       "justification": "p and n enter ℤ before subtraction and d is already an integer. Divisibility of d−1 by p−1 and the exception d ≠ 2−n are signed tests. Only 1−d is then cast to ZMod p."
     }
-  ]
+  ],
+  "shipped_source_files": 10
 }

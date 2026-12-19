@@ -63,10 +63,10 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ToeplitzCubeZeroE3/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "8bc2876badbfe2fe2ceaa450a0a9bcda34f77717714542a18b00e4feadac7e51",
+  "sources_sha256": "8293b814484cd94af36825e76fcac3d3f8652d1b35c4f92109f31844be3e6f07",
   "per_file_sha256": {
     "ToeplitzCubeZeroE3.lean": "dbc824707f5d7a765d4616f39301ff50250abb0d2d763ef873838a55427793dc",
-    "ToeplitzCubeZeroE3/Apolar.lean": "2d4b31f46bdd39b58b106b63effa69439729312a6b5619e72855d9d60e8c6e54",
+    "ToeplitzCubeZeroE3/Apolar.lean": "676156be730ba98a2fc465fb4c834768dbfe46489fc0feaea8a249e695768bcc",
     "ToeplitzCubeZeroE3/Assembly.lean": "617c42ead5298efaa93477f70cb933fc60bc7692a9bb598bf7c65784868ecb40",
     "ToeplitzCubeZeroE3/Basic.lean": "f5d0f88c1dd7a383505816b6a34fe8675c4b7eedf8550497c047c87034ec0db1",
     "ToeplitzCubeZeroE3/Defs.lean": "add94b00dcce3fde6e5e7b03d400c1d1a5986a5e1fdd02100c96eee170b3ccc9",
@@ -79,7 +79,7 @@
   "inputs_sha256": {
     "ToeplitzCubeZeroE3/Verify.lean": "3fb95eb96de5b7e498f7fd2c6268013327fe81e46df05a5b430f47f198b9821c",
     "ToeplitzCubeZeroE3.lean": "dbc824707f5d7a765d4616f39301ff50250abb0d2d763ef873838a55427793dc",
-    "ToeplitzCubeZeroE3/Apolar.lean": "2d4b31f46bdd39b58b106b63effa69439729312a6b5619e72855d9d60e8c6e54",
+    "ToeplitzCubeZeroE3/Apolar.lean": "676156be730ba98a2fc465fb4c834768dbfe46489fc0feaea8a249e695768bcc",
     "ToeplitzCubeZeroE3/Assembly.lean": "617c42ead5298efaa93477f70cb933fc60bc7692a9bb598bf7c65784868ecb40",
     "ToeplitzCubeZeroE3/Basic.lean": "f5d0f88c1dd7a383505816b6a34fe8675c4b7eedf8550497c047c87034ec0db1",
     "ToeplitzCubeZeroE3/Defs.lean": "add94b00dcce3fde6e5e7b03d400c1d1a5986a5e1fdd02100c96eee170b3ccc9",

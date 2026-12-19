@@ -41,7 +41,7 @@ Out of scope: the `p^2 × p^2` structure theorem (secondary Claim 6, Theorem Q(b
 - `ToeplitzCubeZeroE3/Basic.lean` — class criterion, `1, 2 ∉ E3(F)`, blow-up multiples, `N3(b)`, `3 ∈ E3` (`char ≠ 2, 3`), and `C4(b)` existence.
 - `ToeplitzCubeZeroE3/Families.lean` — rank-two difference/geometric families (`Theorem F(c)`) and comb matrices (`Theorem G`).
 - `ToeplitzCubeZeroE3/TheoremR.lean` — `Theorem R` explicit `p^k × p^k` matrix over `ZMod p` and field pushforward.
-- `ToeplitzCubeZeroE3/Apolar.lean` — apolarity for a linear functional on polynomials: degree-bounded Bezout, rank bounds from cube zero, the annihilator generator, Wronskian constraints, and the dichotomy for cube-zero functionals.
+- `ToeplitzCubeZeroE3/Apolar.lean` — apolarity for a linear functional on polynomials: degree-bounded Bezout, rank bounds from cube zero, the annihilator generator, Wronskian constraints, and the dichotomy (`core_dichotomy`) for cube-zero functionals at positive sizes `n ≥ 1` satisfying `(n : F) = 0`, `SplitsInPowers F n`, and `WronskianRigid F n`.
 - `ToeplitzCubeZeroE3/NoGo.lean` — translation from Toeplitz matrices to functionals, descent from the algebraic closure, and the exclusions of `p`, `2p` and `9`.
 - `ToeplitzCubeZeroE3/Assembly.lean` — `prop_L0`, `e3_existence_ge_five`, `e3_existence_char_three`, `e3_spectrum_ge_five`, `e3_spectrum_char_three`.
 - `ToeplitzCubeZeroE3/Sanity.lean` — 16 affirmative/negative definition unit tests and 18 hypothesis-satisfiability witnesses.
