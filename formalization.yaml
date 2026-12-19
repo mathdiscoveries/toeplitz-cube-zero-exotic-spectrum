@@ -107,14 +107,14 @@ automation:
         hardware: "cloud VM"
     - method: agent
       models: []
-      framework: "AI systems (statement-fidelity audit)"
-      tool_setup: "Independent informal-proof checking and blind statement-fidelity back-translation and audit of Challenge.lean against lean/sources/claims.md (wrote neither the Lean specification nor the Lean proofs)."
+      framework: "AI systems (automated statement-fidelity assessment)"
+      tool_setup: "Automated statement-fidelity assessment recorded in ToeplitzCubeZeroE3/fidelity.json covering the 18 compared theorem statements in Challenge.lean, the scope count of 8 specification definitions, hypothesis-satisfiability witness references in ToeplitzCubeZeroE3/Sanity.lean, and three arithmetic-operator signoffs."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local"
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human maintainer operated the automated workflow and curated the repository without manually authoring or refereeing proofs; autonomous AI systems handled mathematical discovery, checking of the informal proofs, and Lean 4 formalization; the Lean 4 kernel (lake build and ToeplitzCubeZeroE3/Verify.lean) performs the mechanical proof checking. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human maintainer defined the problem scope, operated the automated workflow, and curated the repository without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and automated statement-fidelity assessment, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus ToeplitzCubeZeroE3/Verify.lean axiom checks on the implementation library) performs local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The 18 compared theorems formalize Claims 0 to 5. Claims 1, 2 and 4 are stated over every field of the given characteristic, which is more general than the algebraically closed setting of the source statements. Fields are quantified over Lean's base universe Type, not over every universe. Secondary Claim 6 (Theorem Q(b)) is excluded."
@@ -123,7 +123,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Mechanically checked in the Lean 4.35.0 kernel via lake build, ToeplitzCubeZeroE3/Verify.lean (107 explicitly listed library theorems and lemmas, zero sorry outside Challenge.lean, zero native_decide, standard axioms only), and ToeplitzCubeZeroE3/Sanity.lean (18 hypothesis-satisfiability witnesses and 16 unit tests). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ToeplitzCubeZeroE3/fidelity.json maps the 18 of 18 formal Lean theorem statements and all 8 of 8 specification definitions against their informal mathematical statements, together with hypothesis-satisfiability witness references and domain-guard checks for partial or truncated arithmetic operations (no unresolved mismatches reported). No human mathematician has yet refereed the proof."
+  notes: "Mechanically checked in the Lean 4.35.0 kernel via lake build on Solution.lean and the implementation library, ToeplitzCubeZeroE3/Verify.lean (107 explicitly listed library theorems and lemmas, zero sorry outside Challenge.lean, zero native_decide, standard axioms only), and ToeplitzCubeZeroE3/Sanity.lean (18 hypothesis-satisfiability witnesses and 16 unit tests). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ToeplitzCubeZeroE3/fidelity.json maps the 18 of 18 compared Lean theorem statements against their informal mathematical statements, records the scope count of 8 specification definitions, links hypothesis-satisfiability witnesses in ToeplitzCubeZeroE3/Sanity.lean, and logs three arithmetic-operator signoffs (no unresolved mismatches reported); the 8 Lean specification definitions and 18 theorem statements are exported in the accompanying declaration packet with digests recorded in ToeplitzCubeZeroE3/fidelity-packet-record.json. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "ToeplitzCubeZeroE3"
@@ -147,7 +147,7 @@ alignment:
     - name: "inE3_prime_pow_mul"
       informal: "For every prime p >= 5, field F of characteristic p, k >= 2, and m >= 1, m * p^k lies in E3(F)."
     - name: "prop_L0"
-      informal: "Proposition L0 (a)-(c): hole reduction for E3(F) over an algebraically closed field F of odd prime characteristic p >= 3."
+      informal: "Proposition L0 (a)-(c) for an algebraically closed field F of odd prime characteristic p >= 3: (a) every n >= 3 with p not dividing n and every n >= 1 with p dividing n outside {p, 2p, p^2} lies in E3(F), while 1 and 2 do not lie in E3(F) (leaving at most p, 2p, and p^2 as candidate holes among n >= 3); (b) for p >= 5, 3 and 4 lie in E3(F); (c) for p = 3, 3 does not lie in E3(F) while 4 and 5 lie in E3(F)."
     - name: "class_criterion"
       informal: "Over any field F, an (m+1) x (m+1) Toeplitz matrix T lies in a class iff T^2 is Toeplitz iff rank [alpha; beta] <= 1."
     - name: "not_inE3_one_two"

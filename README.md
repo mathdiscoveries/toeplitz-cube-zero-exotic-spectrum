@@ -18,7 +18,7 @@ An $n \times n$ matrix $T$ over a field $F$ is **Toeplitz** (`IsToeplitz`) if $T
 6. `inE3_of_comb_ge` — cofinite threshold, over any field of odd prime char `p`: for `2 * p * p ≤ n + p`, `W(n, ⌊n / p⌋ + 1)` gives `n ∈ E3(F)`.
 7. `nilpotent_three_inClass_char_three` — in char `3`, every nilpotent `3 × 3` Toeplitz matrix lies in a class (`3 ∉ E3(F)`).
 8. `inE3_four_of_exists_sq_neg_one` — in char `≠ 2`, if `-1` is a square in `F`, then `4 ∈ E3(F)`.
-9. `prop_L0` — Proposition L0 hole reduction (parts (a)–(c)).
+9. `prop_L0` — Proposition L0 (a)–(c) for an algebraically closed field `F` of odd prime char `p ≥ 3`: (a) `n ∈ E3(F)` for every `n ≥ 3` with `p ∤ n` and every `n ≥ 1` with `p ∣ n` outside `{p, 2p, p^2}`, while `1, 2 ∉ E3(F)` (leaving at most `p`, `2p`, and `p^2` as candidate holes among `n ≥ 3`); (b) for `p ≥ 5`, `3, 4 ∈ E3(F)`; (c) for `p = 3`, `3 ∉ E3(F)` and `4, 5 ∈ E3(F)`.
 10. `theorem_R` — explicit exotic cube-zero `p^k × p^k` Toeplitz matrix over `ZMod p` for prime `p ≥ 5` and `k ≥ 2`.
 11. `inE3_prime_pow_mul` — `m * p ^ k ∈ E3(F)` over any field `F` of prime char `p ≥ 5` (`k ≥ 2`, `m ≥ 1`).
 12. `e3_existence_ge_five` — for algebraically closed `F` of prime char `p ≥ 5`, every `n ≥ 3` outside `{p, 2p}` lies in `E3(F)`.
@@ -47,7 +47,7 @@ Out of scope: the `p^2 × p^2` structure theorem (secondary Claim 6, Theorem Q(b
 - `ToeplitzCubeZeroE3/Sanity.lean` — 16 affirmative/negative definition unit tests and 18 hypothesis-satisfiability witnesses.
 - `ToeplitzCubeZeroE3/Verify.lean` — `#print axioms` queries for all 107 explicitly listed library theorems and lemmas in `Defs`, `Basic`, `Families`, `TheoremR`, `Apolar`, `NoGo` and `Assembly` (the `Sanity.lean` unit tests are not queried).
 - `ToeplitzCubeZeroE3/receipt.json`, `ToeplitzCubeZeroE3/axioms.out` — record of the kernel build and its `#print axioms` output.
-- `ToeplitzCubeZeroE3/fidelity.json` — record of the automated statement-fidelity assessment by AI systems.
+- `ToeplitzCubeZeroE3/fidelity.json`, `ToeplitzCubeZeroE3/fidelity-packet-record.json` — record of the automated statement-fidelity assessment by AI systems (18 compared theorem mappings, scope count of 8 specification definitions, witness links, and three arithmetic-operator signoffs) and digest record for the accompanying exported declaration packet (8 Lean specification definitions and 18 theorem statements).
 - `BARRIERS.md`, `formalization.yaml`, `CITATION.cff`, `.zenodo.json`, `LICENSE`, `.github/workflows/palomar-preflight.yml`.
 
 ## Building

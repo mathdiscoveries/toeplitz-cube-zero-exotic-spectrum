@@ -105,7 +105,7 @@
     },
     {
       "claim_id": "0i",
-      "informal_statement": "Proposition L0 (a)-(c): hole reduction for E3(F) over an algebraically closed field F of odd prime characteristic p >= 3.",
+      "informal_statement": "Proposition L0 (a)-(c) for an algebraically closed field F of odd prime characteristic p >= 3: (a) every n >= 3 with p not dividing n and every n >= 1 with p dividing n outside {p, 2p, p^2} lies in E3(F), while 1 and 2 do not lie in E3(F) (leaving at most p, 2p, and p^2 as candidate holes among n >= 3); (b) for p >= 5, 3 and 4 lie in E3(F); (c) for p = 3, 3 does not lie in E3(F) while 4 and 5 lie in E3(F).",
       "lean_theorem": "ToeplitzCubeZeroE3.prop_L0",
       "lean_statement_sha256": "25e753b39d0c767f8f1040024d958f0307f7bcd4b6aa2085f8a19a18b657d1ed",
       "fidelity": "exact",

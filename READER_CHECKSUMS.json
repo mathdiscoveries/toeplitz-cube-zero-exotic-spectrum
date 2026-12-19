@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "README.md",
-      "source_sha256": "292023557e8858cbc4237b507b8634e122c66e5c79bff01517aab53aa400ec15",
+      "source_sha256": "e76bb5cbdf93952c11975f20f53bf88b1620cc88bc24f64a37085fc0decd4565",
       "source_lines": 66,
-      "reader_sha256": "9489f34492a562825d59062e964a310ed8ccbd51a72ddd65af5a5a19f7d4cdc5",
+      "reader_sha256": "de680fa68f249a2217d8a959f0584595314a57a228511b43fbcffc46ad61aa15",
       "reader_lines": 68,
       "summary": "reader checksum note added"
     },
@@ -22,7 +22,7 @@
       "path": "ToeplitzCubeZeroE3/fidelity.json",
       "source_sha256": "4824b990943007a94d36fdabca85045092229b055cc6ffddecac93068393294a",
       "source_lines": 324,
-      "reader_sha256": "de21fd27b7c9b82c646b367a399fdd4bbbc230c3ac207fc9e144ab63ee4f86d0",
+      "reader_sha256": "5734d94395f301b0f6ae94dca6b5c1cb82583a3a140117d31ab62fa18ea5ba38",
       "reader_lines": 234,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
@@ -36,9 +36,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "e2df9e18fcada94cbae081032360be4f095cf35317ea3ba03fb44b15e5002652",
+      "source_sha256": "61292d35e5e890e006347ba8bcc66755b1ea80d0ea293b4fbcad11d3a7c82da2",
       "source_lines": 166,
-      "reader_sha256": "15518142f51b35eab53caf4c6f5dfabe03fe53e999ad00879f1ba3106e9841f9",
+      "reader_sha256": "df5f904d6e2aee4059a3bf3cfdb7509c31a4a13ea00e2235f601c52df0be4bb7",
       "reader_lines": 166,
       "summary": "standalone reader metadata export"
     }
