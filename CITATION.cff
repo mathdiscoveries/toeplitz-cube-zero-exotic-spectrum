@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "Exotic Cube-Zero Toeplitz Spectrum E3(F) in Odd Characteristic"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum"
+abstract: >-
+  Standalone Lean 4 (v4.35.0) and Mathlib (v4.35.0) formalization of the
+  exotic cube-zero Toeplitz spectrum E3(F), the set of sizes n admitting an
+  n x n Toeplitz matrix T over F with T^3 = 0 that is neither triangular nor
+  theta-circulant. For F algebraically closed of characteristic p, proves
+  E3(F) = {n >= 3} minus {p, 2p} when p >= 5 and E3(F) = {n >= 3} minus
+  {3, 6, 9} when p = 3, with 18 compared theorems, zero sorry in proofs, zero
+  native_decide, and standard axioms only. Generated and checked by AI
+  systems. No human mathematician has yet refereed the proof.

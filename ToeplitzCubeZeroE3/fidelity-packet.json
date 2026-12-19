@@ -1,0 +1,175 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.InE3",
+      "type": "(F : Type) → [Field F] → ℕ → Prop",
+      "value": "fun (F : Type) [Field F] (n : ℕ) =>\n  1 ≤ n ∧ ∃ (T : Matrix (Fin n) (Fin n) F), ToeplitzCubeZeroE3.IsExoticToeplitz T ∧ T * T * T = 0"
+    },
+    {
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.IsExoticToeplitz",
+      "type": "{F : Type} → [Field F] → {n : ℕ} → Matrix (Fin n) (Fin n) F → Prop",
+      "value": "fun {F : Type} [Field F] {n : ℕ} (T : Matrix (Fin n) (Fin n) F) =>\n  ToeplitzCubeZeroE3.IsToeplitz T ∧ ¬ToeplitzCubeZeroE3.IsInClass T"
+    },
+    {
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.IsInClass",
+      "type": "{F : Type} → [Field F] → {n : ℕ} → Matrix (Fin n) (Fin n) F → Prop",
+      "value": "fun {F : Type} [Field F] {n : ℕ} (T : Matrix (Fin n) (Fin n) F) =>\n  (∀ (i j : Fin n), ↑j < ↑i → T i j = 0) ∨\n    (∀ (i j : Fin n), ↑i < ↑j → T i j = 0) ∨\n      ∃ (θ : F), ∀ (i j i' j' : Fin n), ↑i + ↑j' + n = ↑j + ↑i' → T i j = θ * T i' j'",
+      "value_typed": "fun {F : Type} [Field F] {n : ℕ} (T : Matrix (Fin n) (Fin n) F) =>\n  (∀ (i j : Fin n), (↑j : ℕ) < (↑i : ℕ) → T i j = 0) ∨\n    (∀ (i j : Fin n), (↑i : ℕ) < (↑j : ℕ) → T i j = 0) ∨\n      ∃ (θ : F), ∀ (i j i' j' : Fin n), (↑i : ℕ) + (↑j' : ℕ) + n = (↑j : ℕ) + (↑i' : ℕ) → T i j = θ * T i' j'"
+    },
+    {
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.IsToeplitz",
+      "type": "{F : Type} → {n : ℕ} → Matrix (Fin n) (Fin n) F → Prop",
+      "value": "fun {F : Type} {n : ℕ} (T : Matrix (Fin n) (Fin n) F) =>\n  ∀ (i₁ j₁ i₂ j₂ : Fin n), ↑i₁ + ↑j₂ = ↑i₂ + ↑j₁ → T i₁ j₁ = T i₂ j₂",
+      "value_typed": "fun {F : Type} {n : ℕ} (T : Matrix (Fin n) (Fin n) F) =>\n  ∀ (i₁ j₁ i₂ j₂ : Fin n), (↑i₁ : ℕ) + (↑j₂ : ℕ) = (↑i₂ : ℕ) + (↑j₁ : ℕ) → T i₁ j₁ = T i₂ j₂"
+    },
+    {
+      "equations": [
+        {
+          "name": "ToeplitzCubeZeroE3.alphaBetaMatrix.eq_1",
+          "statement": "∀ {F : Type} {m : ℕ} (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F) (r : Fin 2) (k : Fin m), ToeplitzCubeZeroE3.alphaBetaMatrix T r k = if r = 0 then T k.succ 0 else T 0 k.rev.succ"
+        }
+      ],
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.alphaBetaMatrix",
+      "type": "{F : Type} → {m : ℕ} → Matrix (Fin (m + 1)) (Fin (m + 1)) F → Matrix (Fin 2) (Fin m) F",
+      "value": "fun {F : Type} {m : ℕ} (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F) (r : Fin 2) (k : Fin m) =>\n  if r = 0 then T k.succ 0 else T 0 k.rev.succ"
+    },
+    {
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.combMatrix",
+      "type": "(F : Type) → [Field F] → (n : ℕ) → ℕ → Matrix (Fin n) (Fin n) F",
+      "value": "fun (F : Type) [Field F] (n m : ℕ) (i j : Fin n) => if ↑i + n ≡ ↑j [MOD m] then 1 else 0",
+      "value_typed": "fun (F : Type) [Field F] (n m : ℕ) (i j : Fin n) => if (↑i : ℕ) + n ≡ (↑j : ℕ) [MOD m] then 1 else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.theoremRMatrix",
+      "type": "(p k : ℕ) → Matrix (Fin (p ^ k)) (Fin (p ^ k)) (ZMod p)",
+      "value": "fun (p k : ℕ) (i j : Fin (p ^ k)) => ToeplitzCubeZeroE3.theoremRSymbol p (p ^ k) (↑↑i - ↑↑j)",
+      "value_typed": "fun (p k : ℕ) (i j : Fin (p ^ k)) => ToeplitzCubeZeroE3.theoremRSymbol p (p ^ k) ((↑(↑i : ℕ) : ℤ) - (↑(↑j : ℕ) : ℤ))"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ZMod p",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "ToeplitzCubeZeroE3.theoremRSymbol",
+      "type": "(p : ℕ) → ℕ → ℤ → ZMod p",
+      "value": "fun (p n : ℕ) (d : ℤ) => if ↑p - 1 ∣ d - 1 ∧ d ≠ 2 - ↑n then ↑(1 - d) else 0",
+      "value_typed": "fun (p n : ℕ) (d : ℤ) => if (↑p : ℤ) - 1 ∣ d - 1 ∧ d ≠ 2 - (↑n : ℤ) then (↑(1 - d) : ZMod p) else 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ToeplitzCubeZeroE3.inE3_of_comb_ge",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ToeplitzCubeZeroE3.class_criterion",
+      "statement": "∀ (F : Type) [inst : Field F] (m : ℕ) (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F), ToeplitzCubeZeroE3.IsToeplitz T → (ToeplitzCubeZeroE3.IsInClass T ↔ ToeplitzCubeZeroE3.IsToeplitz (T * T)) ∧ (ToeplitzCubeZeroE3.IsInClass T ↔ (ToeplitzCubeZeroE3.alphaBetaMatrix T).rank ≤ 1)",
+      "statement_sha256": "0e64ee78187d06a490c084ac3ec7a284fab90050df740a717d4c4d927b02bdc5"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero",
+      "statement": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n m : ℕ), n < p * m → 2 * p * m ≤ 2 * n + m → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.combMatrix F n m) ∧ ToeplitzCubeZeroE3.combMatrix F n m * ToeplitzCubeZeroE3.combMatrix F n m * ToeplitzCubeZeroE3.combMatrix F n m = 0",
+      "statement_sha256": "7b2f0e4cb6169a848455945e78ec53238c63c6b58e961d4218dfe21792ca872b"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.e3_existence_char_three",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3], ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2 ∧ ¬ToeplitzCubeZeroE3.InE3 F 3 ∧ ∀ (n : ℕ), 3 ≤ n → n ≠ 3 → n ≠ 6 → n ≠ 9 → ToeplitzCubeZeroE3.InE3 F n",
+      "statement_sha256": "32d784fb6f026cce3f6b875695ed65968ae430e3dc6d839c56a4965598b8683f"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.e3_existence_ge_five",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (n : ℕ), 3 ≤ n → n ≠ p → n ≠ 2 * p → ToeplitzCubeZeroE3.InE3 F n",
+      "statement_sha256": "98091a96e1dd168b02c1a2c7899e41307d124883c9ece04faa81700ea640762e"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.e3_spectrum_char_three",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3] (n : ℕ), ToeplitzCubeZeroE3.InE3 F n ↔ 3 ≤ n ∧ n ≠ 3 ∧ n ≠ 6 ∧ n ≠ 9",
+      "statement_sha256": "372ae578144355cd8e2978571970665d75b6561aee251256ad02b0dfab4822e2"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.e3_spectrum_ge_five",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (n : ℕ), ToeplitzCubeZeroE3.InE3 F n ↔ 3 ≤ n ∧ n ≠ p ∧ n ≠ 2 * p",
+      "statement_sha256": "1076e43cd53a61f5ff62d8d91b4c5baba36fd811450c7512596de2e39ad41c41"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one",
+      "statement": "∀ (F : Type) [inst : Field F], 2 ≠ 0 → (∃ (i : F), i ^ 2 = -1) → ToeplitzCubeZeroE3.InE3 F 4",
+      "statement_sha256": "c4ec25372e72f7dddcdc99eb316099c1a147b5cf0f393fba081cb96e6a25f2d8"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.inE3_mul",
+      "statement": "∀ (F : Type) [inst : Field F] (n k : ℕ), 1 ≤ k → ToeplitzCubeZeroE3.InE3 F n → ToeplitzCubeZeroE3.InE3 F (k * n)",
+      "statement_sha256": "a6e18ef5a29c21f871f08eea8a19b29d9347fcd60251919a7bb7ec56bcab9535"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.inE3_of_comb_ge",
+      "statement": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n : ℕ), 2 * p * p ≤ n + p → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.combMatrix F n (n / p + 1)) ∧ ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) * ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) * ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) = 0 ∧ ToeplitzCubeZeroE3.InE3 F n",
+      "statement_sha256": "7b773049f76fb024edfd919725b95a596ef57ff5f773aae82d89b2ab3e2633f3"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.inE3_of_not_dvd",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n : ℕ), 3 ≤ n → ¬p ∣ n → ToeplitzCubeZeroE3.InE3 F n",
+      "statement_sha256": "180a625327485e0afc7a826da16ff716fcef5632be18d1292b93202cb64a8fca"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.inE3_prime_pow_mul",
+      "statement": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (k m : ℕ), 2 ≤ k → 1 ≤ m → ToeplitzCubeZeroE3.InE3 F (m * p ^ k)",
+      "statement_sha256": "38d0ab25d2a4807be42aa93926442852c1d714c13c9cd8e226b7b09c4b5c322f"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three",
+      "statement": "∀ (F : Type) [inst : Field F] [CharP F 3] (T : Matrix (Fin 3) (Fin 3) F), ToeplitzCubeZeroE3.IsToeplitz T → (∃ (k : ℕ), T ^ k = 0) → ToeplitzCubeZeroE3.IsInClass T",
+      "statement_sha256": "d20b6b454a6c61c887a8fe692531eb20401cfcb0f62966b1d4564a77bec7cb78"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.not_inE3_nine_char_three",
+      "statement": "∀ (F : Type) [inst : Field F] [CharP F 3], ¬ToeplitzCubeZeroE3.InE3 F 9",
+      "statement_sha256": "31b73112d7e90c78f42fde1ad6eea204243012b4763c150391874d0f8879a4f3"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.not_inE3_one_two",
+      "statement": "∀ (F : Type) [inst : Field F], ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2",
+      "statement_sha256": "86a0cacb638782707e0974ac7538ea63d7aa991e7170a38162bc39e985dbbc59"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.not_inE3_prime",
+      "statement": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], ¬ToeplitzCubeZeroE3.InE3 F p",
+      "statement_sha256": "660df89738d5ab69cae417eb0ba4eef46e1100d6d35d8f4554f516eac168587a"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.not_inE3_two_mul_prime",
+      "statement": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ¬ToeplitzCubeZeroE3.InE3 F (2 * p)",
+      "statement_sha256": "118d345b7b296207b57fa5bf9750a3cef1d7d0384458e39a83fa6ccebae84f7f"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.prop_L0",
+      "statement": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ((∀ (n : ℕ), 3 ≤ n → ¬p ∣ n → ToeplitzCubeZeroE3.InE3 F n) ∧ (∀ (n : ℕ), 1 ≤ n → p ∣ n → n ≠ p → n ≠ 2 * p → n ≠ p * p → ToeplitzCubeZeroE3.InE3 F n) ∧ ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2) ∧ (5 ≤ p → ToeplitzCubeZeroE3.InE3 F 3 ∧ ToeplitzCubeZeroE3.InE3 F 4) ∧ (p = 3 → ¬ToeplitzCubeZeroE3.InE3 F 3 ∧ ToeplitzCubeZeroE3.InE3 F 4 ∧ ToeplitzCubeZeroE3.InE3 F 5)",
+      "statement_sha256": "25e753b39d0c767f8f1040024d958f0307f7bcd4b6aa2085f8a19a18b657d1ed"
+    },
+    {
+      "name": "ToeplitzCubeZeroE3.theorem_R",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 5 ≤ p → ∀ (k : ℕ), 2 ≤ k → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.theoremRMatrix p k) ∧ ToeplitzCubeZeroE3.theoremRMatrix p k * ToeplitzCubeZeroE3.theoremRMatrix p k * ToeplitzCubeZeroE3.theoremRMatrix p k = 0",
+      "statement_sha256": "d7a9f4a68904f85d473f97c0fac1d6238ad1446eb12b72ec9b2a8afcf4f838e2"
+    }
+  ]
+}

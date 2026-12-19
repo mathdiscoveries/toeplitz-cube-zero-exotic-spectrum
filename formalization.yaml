@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exotic Cube-Zero Toeplitz Spectrum E3(F) in Odd Characteristic"
+  description: "Standalone Lean 4 and Mathlib formalization of the exotic cube-zero Toeplitz spectrum E3(F), the set of sizes n admitting an n x n Toeplitz matrix T over F with T^3 = 0 that is neither triangular nor theta-circulant. For F algebraically closed of characteristic p, proves E3(F) = {n >= 3} minus {p, 2p} when p >= 5 and E3(F) = {n >= 3} minus {3, 6, 9} when p = 3. The 18 compared theorems also cover the class criterion, closure under multiples, the rank-two and comb families, Proposition L0, Theorem R (an explicit exotic cube-zero p^k x p^k matrix over F_p for p >= 5, k >= 2), and the exclusions of p and 2p (and of 9 when p = 3) over every field of odd characteristic p. Zero sorry in proofs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.RA", "math.AC", "math.CO"]
+  msc2020: ["15B05", "15A21", "11T06"]
+
+sources:
+  - title: "Exotic Cube-Zero Toeplitz Spectrum E3(F) in Odd Characteristic"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record for this standalone Lean 4 + Mathlib formalization (18 compared theorems covering prerequisites, Proposition L0, Theorem R, the exclusions of p, 2p and 9, and the exact spectrum E3(F) over algebraically closed fields of odd characteristic). Zero sorry in Solution.lean and the library, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On some properties of Toeplitz matrices"
+    authors:
+      - "Dan Kucerovsky"
+      - "Kaveh Mousavand"
+      - "Aydin Sarraf"
+    id: "https://doi.org/10.1080/23311835.2016.1154705"
+    type: paper
+    location: "https://doi.org/10.1080/23311835.2016.1154705"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cogent Mathematics 3 (2016), 1154705: establishes the general commutative-ring Toeplitz product criterion (Theorem 2.1) and counts degree-two nilpotent (T^2 = 0) and involutory Toeplitz matrices over prime fields (2020-02-25 corrected online version read in full)."
+  - title: "Correction"
+    authors:
+      - "Dan Kucerovsky"
+      - "Kaveh Mousavand"
+      - "Aydin Sarraf"
+    id: "https://doi.org/10.1080/25742558.2018.1520444"
+    type: paper
+    location: "https://doi.org/10.1080/25742558.2018.1520444"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cogent Mathematics & Statistics 5 (2018), no. 1, 1520444: published correction integrated on p. 11 of the read 2020-02-25 corrected online PDF of the 2016 article (standalone publisher notice not separately accessed)."
+  - title: "On algebras of Toeplitz matrices"
+    authors:
+      - "Tamir Shalom"
+    id: "https://doi.org/10.1016/0024-3795(87)90345-4"
+    type: paper
+    location: "https://doi.org/10.1016/0024-3795(87)90345-4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Linear Algebra and its Applications 96 (1987), 211-226: primary antecedent for the scalar maximal Toeplitz algebras and the matrix-product criterion underlying class_criterion; credited via full-text reading of Khan and Timotin (2019, arXiv:1811.04252v2, Section 2 and Lemma 3.1(i)); paywalled full text not read directly."
+  - title: "Algebras of block Toeplitz matrices with commuting entries"
+    authors:
+      - "Muhammad Ahsan Khan"
+      - "Dan Timotin"
+    id: "https://arxiv.org/abs/1811.04252"
+    type: paper
+    location: "https://arxiv.org/abs/1811.04252"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1811.04252v2 (2019): background summarizing maximal scalar Toeplitz algebras (triangular and generalized circulants)."
+  - title: "Noncirculant Toeplitz matrices all of whose powers are Toeplitz"
+    authors:
+      - "Kent Griffin"
+      - "Jeffrey L. Stuart"
+      - "Michael J. Tsatsomeros"
+    id: "https://doi.org/10.1007/s10587-008-0078-8"
+    type: paper
+    location: "https://doi.org/10.1007/s10587-008-0078-8"
+    relationship: background
+    author_endorsement: n/a
+    note: "Czechoslovak Mathematical Journal 58 (133) (2008), no. 4, 1185-1193: studies a family of noncirculant complex Toeplitz matrices all of whose powers are Toeplitz (an exotic cube-zero Toeplitz matrix has a square that is not Toeplitz)."
+  - title: "Linear spaces of Toeplitz and nilpotent matrices"
+    authors:
+      - "Richard A. Brualdi"
+      - "Keith L. Chavey"
+    id: "https://doi.org/10.1016/0097-3165(93)90025-4"
+    type: paper
+    location: "https://doi.org/10.1016/0097-3165(93)90025-4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Journal of Combinatorial Theory, Series A 63 (1993), 65-78 (Zbl 0772.05019): dimension bounds on linear spaces of Toeplitz and nilpotent matrices."
+
+related_formalizations: []
+
+status:
+  scope: "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization of the exotic cube-zero Toeplitz spectrum E3(F): 18 of 18 compared theorems in Challenge.lean / Solution.lean / comparator.json covering Claim 0 prerequisites, Proposition L0, Claim 1 (Theorem P), Claim 2 (Theorem S), Claim 3 (Theorem R), Claim 4 (Theorem Q(a)), and Claim 5 (the exact spectrum), with 107 explicitly listed library theorems and lemmas audited via #print axioms in ToeplitzCubeZeroE3/Verify.lean. Zero sorry in Solution.lean and the library, zero native_decide, standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems operated by the author"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Independent informal-proof checking and blind statement-fidelity back-translation and audit of Challenge.lean against lean/sources/claims.md (wrote neither the Lean specification nor the Lean proofs)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human maintainer operated the automated workflow and curated the repository without manually authoring or refereeing proofs; autonomous AI systems handled mathematical discovery, checking of the informal proofs, and Lean 4 formalization; the Lean 4 kernel (lake build and ToeplitzCubeZeroE3/Verify.lean) performs the mechanical proof checking. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The 18 compared theorems formalize Claims 0 to 5. Claims 1, 2 and 4 are stated over every field of the given characteristic, which is more general than the algebraically closed setting of the source statements. Fields are quantified over Lean's base universe Type, not over every universe. Secondary Claim 6 (Theorem Q(b)) is excluded."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Mechanically checked in the Lean 4.35.0 kernel via lake build, ToeplitzCubeZeroE3/Verify.lean (107 explicitly listed library theorems and lemmas, zero sorry outside Challenge.lean, zero native_decide, standard axioms only), and ToeplitzCubeZeroE3/Sanity.lean (18 hypothesis-satisfiability witnesses and 16 unit tests). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ToeplitzCubeZeroE3/fidelity.json maps the 18 of 18 formal Lean theorem statements and all 8 of 8 specification definitions against their informal mathematical statements, together with hypothesis-satisfiability witness references and domain-guard checks for partial or truncated arithmetic operations (no unresolved mismatches reported). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ToeplitzCubeZeroE3"
+  theorems:
+    - name: "e3_spectrum_ge_five"
+      informal: "For every algebraically closed field F of prime characteristic p >= 5, E3(F) consists of exactly the integers n >= 3 other than p and 2p."
+    - name: "e3_spectrum_char_three"
+      informal: "For every algebraically closed field F of characteristic 3, E3(F) consists of exactly the integers n >= 3 other than 3, 6 and 9."
+    - name: "not_inE3_prime"
+      informal: "Over every field F of prime characteristic p, p does not lie in E3(F)."
+    - name: "not_inE3_two_mul_prime"
+      informal: "Over every field F of prime characteristic p >= 3, 2p does not lie in E3(F)."
+    - name: "not_inE3_nine_char_three"
+      informal: "Over every field F of characteristic 3, 9 does not lie in E3(F)."
+    - name: "e3_existence_ge_five"
+      informal: "For every algebraically closed field F of prime characteristic p >= 5, every integer n >= 3 outside {p, 2p} lies in E3(F)."
+    - name: "e3_existence_char_three"
+      informal: "For every algebraically closed field F of characteristic 3, 1, 2, 3 do not lie in E3(F), and every integer n >= 3 outside {3, 6, 9} lies in E3(F)."
+    - name: "theorem_R"
+      informal: "For every prime p >= 5 and integer k >= 2, the explicit p^k x p^k Toeplitz matrix theoremRMatrix p k over ZMod p is exotic and satisfies T^3 = 0."
+    - name: "inE3_prime_pow_mul"
+      informal: "For every prime p >= 5, field F of characteristic p, k >= 2, and m >= 1, m * p^k lies in E3(F)."
+    - name: "prop_L0"
+      informal: "Proposition L0 (a)-(c): hole reduction for E3(F) over an algebraically closed field F of odd prime characteristic p >= 3."
+    - name: "class_criterion"
+      informal: "Over any field F, an (m+1) x (m+1) Toeplitz matrix T lies in a class iff T^2 is Toeplitz iff rank [alpha; beta] <= 1."
+    - name: "not_inE3_one_two"
+      informal: "Over any field F, neither 1 nor 2 lies in E3(F)."
+    - name: "inE3_mul"
+      informal: "Over any field F, E3(F) is closed under positive integer multiples."
+    - name: "inE3_of_not_dvd"
+      informal: "For an algebraically closed field F of odd prime characteristic p >= 3 and n >= 3 with p not dividing n, n lies in E3(F)."
+    - name: "combMatrix_exotic_cube_zero"
+      informal: "Over any field F of odd prime characteristic p >= 3, whenever n < p * m and 2 * p * m <= 2 * n + m, the comb matrix W(n, m) is exotic and has cube zero."
+    - name: "inE3_of_comb_ge"
+      informal: "Over any field F of odd prime characteristic p >= 3, for every n >= p(2p - 1), W(n, floor(n/p) + 1) is exotic and has cube zero, so n lies in E3(F)."
+    - name: "nilpotent_three_inClass_char_three"
+      informal: "Over any field F of characteristic 3, every nilpotent 3 x 3 Toeplitz matrix lies in a class."
+    - name: "inE3_four_of_exists_sq_neg_one"
+      informal: "Over any field F of characteristic not 2 in which -1 is a square, 4 lies in E3(F)."

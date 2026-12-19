@@ -1,0 +1,51 @@
+{
+  "title": "Exotic Cube-Zero Toeplitz Spectrum E3(F) in Odd Characteristic",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 and Mathlib formalization of the exotic cube-zero Toeplitz spectrum E3(F), the set of sizes n admitting an n x n Toeplitz matrix T over F with T^3 = 0 that is neither triangular nor theta-circulant. For F algebraically closed of characteristic p, proves E3(F) = {n >= 3} minus {p, 2p} when p >= 5 and E3(F) = {n >= 3} minus {3, 6, 9} when p = 3. The 18 compared theorems also cover the class criterion, closure under multiples, the rank-two and comb families, Proposition L0, Theorem R (an explicit exotic cube-zero p^k x p^k matrix over F_p for p >= 5, k >= 2), and the exclusions of p and 2p (and of 9 when p = 3) over every field of odd characteristic p. Zero sorry in proofs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Toeplitz matrices",
+    "nilpotent matrices",
+    "positive characteristic",
+    "linear algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/0024-3795(87)90345-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/23311835.2016.1154705",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/25742558.2018.1520444",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10587-008-0078-8",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0097-3165(93)90025-4",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

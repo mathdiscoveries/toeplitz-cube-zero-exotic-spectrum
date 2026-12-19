@@ -1,0 +1,36 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ToeplitzCubeZeroE3.e3_spectrum_ge_five",
+    "ToeplitzCubeZeroE3.e3_spectrum_char_three",
+    "ToeplitzCubeZeroE3.not_inE3_prime",
+    "ToeplitzCubeZeroE3.not_inE3_two_mul_prime",
+    "ToeplitzCubeZeroE3.not_inE3_nine_char_three",
+    "ToeplitzCubeZeroE3.e3_existence_ge_five",
+    "ToeplitzCubeZeroE3.e3_existence_char_three",
+    "ToeplitzCubeZeroE3.theorem_R",
+    "ToeplitzCubeZeroE3.inE3_prime_pow_mul",
+    "ToeplitzCubeZeroE3.prop_L0",
+    "ToeplitzCubeZeroE3.class_criterion",
+    "ToeplitzCubeZeroE3.not_inE3_one_two",
+    "ToeplitzCubeZeroE3.inE3_mul",
+    "ToeplitzCubeZeroE3.inE3_of_not_dvd",
+    "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero",
+    "ToeplitzCubeZeroE3.inE3_of_comb_ge",
+    "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three",
+    "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one"
+  ],
+  "definition_names": [
+    "ToeplitzCubeZeroE3.IsToeplitz",
+    "ToeplitzCubeZeroE3.IsInClass",
+    "ToeplitzCubeZeroE3.IsExoticToeplitz",
+    "ToeplitzCubeZeroE3.InE3",
+    "ToeplitzCubeZeroE3.alphaBetaMatrix",
+    "ToeplitzCubeZeroE3.combMatrix",
+    "ToeplitzCubeZeroE3.theoremRSymbol",
+    "ToeplitzCubeZeroE3.theoremRMatrix"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,1719 @@
+{
+  "status": "PASS",
+  "verify_file": "ToeplitzCubeZeroE3/Verify.lean",
+  "print_axioms_statements": 107,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 196,
+      "kind": "division_operator",
+      "declaration": "ToeplitzCubeZeroE3.inE3_of_comb_ge",
+      "snippet": "IsExoticToeplitz (combMatrix F n (n / p + 1)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "nat_truncating_sub",
+      "declaration": "ToeplitzCubeZeroE3.theoremRMatrix",
+      "snippet": "fun i j => theoremRSymbol p (p ^ k) ((i.1 : ℤ) - (j.1 : ℤ))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 71,
+      "kind": "nat_truncating_sub",
+      "declaration": "ToeplitzCubeZeroE3.theoremRSymbol",
+      "snippet": "if ((p : ℤ) - 1) ∣ (d - 1) ∧ d ≠ 2 - (n : ℤ) then ((1 - d : ℤ) : ZMod p) else 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 18,
+    "exact_lean_claims": 18,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 18,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "ToeplitzCubeZeroE3",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ToeplitzCubeZeroE3/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "8bc2876badbfe2fe2ceaa450a0a9bcda34f77717714542a18b00e4feadac7e51",
+  "per_file_sha256": {
+    "ToeplitzCubeZeroE3.lean": "dbc824707f5d7a765d4616f39301ff50250abb0d2d763ef873838a55427793dc",
+    "ToeplitzCubeZeroE3/Apolar.lean": "2d4b31f46bdd39b58b106b63effa69439729312a6b5619e72855d9d60e8c6e54",
+    "ToeplitzCubeZeroE3/Assembly.lean": "617c42ead5298efaa93477f70cb933fc60bc7692a9bb598bf7c65784868ecb40",
+    "ToeplitzCubeZeroE3/Basic.lean": "f5d0f88c1dd7a383505816b6a34fe8675c4b7eedf8550497c047c87034ec0db1",
+    "ToeplitzCubeZeroE3/Defs.lean": "add94b00dcce3fde6e5e7b03d400c1d1a5986a5e1fdd02100c96eee170b3ccc9",
+    "ToeplitzCubeZeroE3/Families.lean": "f4238897fb3d41904d5cd12d656c7fe2ac38dfdae8d294ca0260564824a98bad",
+    "ToeplitzCubeZeroE3/NoGo.lean": "1bc1084e83767391cacd4797a42f16b51f5a601fa9b0e7cc806c3bca4551a466",
+    "ToeplitzCubeZeroE3/Sanity.lean": "9a766113abe0320141d348955b7b425c929e5e9650186d69c38b115c2b364d87",
+    "ToeplitzCubeZeroE3/TheoremR.lean": "a0368199a2fc6368ec859b5e8a713b1b9c9763f34bdb547cd25072f554ab3fbf",
+    "ToeplitzCubeZeroE3/Verify.lean": "3fb95eb96de5b7e498f7fd2c6268013327fe81e46df05a5b430f47f198b9821c"
+  },
+  "inputs_sha256": {
+    "ToeplitzCubeZeroE3/Verify.lean": "3fb95eb96de5b7e498f7fd2c6268013327fe81e46df05a5b430f47f198b9821c",
+    "ToeplitzCubeZeroE3.lean": "dbc824707f5d7a765d4616f39301ff50250abb0d2d763ef873838a55427793dc",
+    "ToeplitzCubeZeroE3/Apolar.lean": "2d4b31f46bdd39b58b106b63effa69439729312a6b5619e72855d9d60e8c6e54",
+    "ToeplitzCubeZeroE3/Assembly.lean": "617c42ead5298efaa93477f70cb933fc60bc7692a9bb598bf7c65784868ecb40",
+    "ToeplitzCubeZeroE3/Basic.lean": "f5d0f88c1dd7a383505816b6a34fe8675c4b7eedf8550497c047c87034ec0db1",
+    "ToeplitzCubeZeroE3/Defs.lean": "add94b00dcce3fde6e5e7b03d400c1d1a5986a5e1fdd02100c96eee170b3ccc9",
+    "ToeplitzCubeZeroE3/Families.lean": "f4238897fb3d41904d5cd12d656c7fe2ac38dfdae8d294ca0260564824a98bad",
+    "ToeplitzCubeZeroE3/NoGo.lean": "1bc1084e83767391cacd4797a42f16b51f5a601fa9b0e7cc806c3bca4551a466",
+    "ToeplitzCubeZeroE3/TheoremR.lean": "a0368199a2fc6368ec859b5e8a713b1b9c9763f34bdb547cd25072f554ab3fbf",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "36965f291aa93faafd8582fad4bf1c0e649d5425f4a60622e6dddb389710bd29"
+  },
+  "per_file_code_signatures": {
+    "ToeplitzCubeZeroE3.lean": {
+      "code_sha256": "f3798e66d05493b3f7507bc956d63b06e10df9d238c8bb2b38bf7984215824e5",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Apolar.lean": {
+      "code_sha256": "ff1d2506c6a71584a7a7e486686703993e25163852a865bf0acd06467acd7366",
+      "code_lines": 997,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "mod_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "mod_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          366,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "mod_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          538,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          644,
+          false,
+          "decl_doc"
+        ],
+        [
+          677,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "mod_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          776,
+          false,
+          "decl_doc"
+        ],
+        [
+          909,
+          false,
+          "mod_doc"
+        ],
+        [
+          909,
+          false,
+          "decl_doc"
+        ],
+        [
+          913,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Assembly.lean": {
+      "code_sha256": "14a6bf91218f8bdb0957c03d46729360bb65a3fdaa277afe1c0e6b862b30663a",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Basic.lean": {
+      "code_sha256": "d3d890890042f851b858ab5328bcdbb5b176910a5a9aca3f20cb6f9fbdf84a7d",
+      "code_lines": 596,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          364,
+          false,
+          "decl_doc"
+        ],
+        [
+          370,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          515,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          539,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Defs.lean": {
+      "code_sha256": "efb0e87968e4d3db261afadd94f72050da6436420cd6ed78b60e750557e5ecf9",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Families.lean": {
+      "code_sha256": "7fe592cb41eefa4a8902b9ca911889f5c9120d45d45376d89ab9765b3c27e99c",
+      "code_lines": 785,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          410,
+          false,
+          "decl_doc"
+        ],
+        [
+          489,
+          false,
+          "decl_doc"
+        ],
+        [
+          548,
+          false,
+          "decl_doc"
+        ],
+        [
+          554,
+          false,
+          "decl_doc"
+        ],
+        [
+          751,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/NoGo.lean": {
+      "code_sha256": "828e729c529907f24c7e7017059af77bc5b910adabf4b5b826d46088bf1cd29d",
+      "code_lines": 199,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Sanity.lean": {
+      "code_sha256": "9a20249fd94a2fefebd610eaf1dd70ae5df91b4efd5f5cb34dc4e41309fd8f25",
+      "code_lines": 132,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/TheoremR.lean": {
+      "code_sha256": "4abb5a9af6010a671a60adfdb3e22455504f10591ebd2657947b40c3af199fac",
+      "code_lines": 814,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          776,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ],
+        [
+          804,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ToeplitzCubeZeroE3/Verify.lean": {
+      "code_sha256": "006b3b7f5bf5555cbccd468e47b28ffa233fe215d6e9385795b92ddfa1af0d2a",
+      "code_lines": 109,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "36965f291aa93faafd8582fad4bf1c0e649d5425f4a60622e6dddb389710bd29",
+    "lakefile.toml": "0fa682a2033d074328a836f15ceceb3cac4f7b46d0af355263958dd62be9b3ea"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_nine_char_three",
+      "ToeplitzCubeZeroE3.Sanity.witness_prop_L0",
+      "ToeplitzCubeZeroE3.Sanity.not_isInClass_T0_mod5",
+      "ToeplitzCubeZeroE3.Sanity.not_inE3_three_mod3",
+      "ToeplitzCubeZeroE3.Sanity.factPrimeFive",
+      "ToeplitzCubeZeroE3.Sanity.witness_nilpotent_three_inClass_char_three",
+      "ToeplitzCubeZeroE3.Sanity.inE3_three_mod5",
+      "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0",
+      "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_5",
+      "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_ge_five",
+      "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_char_three",
+      "ToeplitzCubeZeroE3.Sanity.isExoticToeplitz_T0_mod5",
+      "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_10_ne_one",
+      "ToeplitzCubeZeroE3.Sanity.witness_theorem_R",
+      "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_two_mul_prime",
+      "ToeplitzCubeZeroE3.Sanity.witness_inE3_mul",
+      "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_not_dvd",
+      "ToeplitzCubeZeroE3.Sanity.not_isToeplitz_diag",
+      "ToeplitzCubeZeroE3.Sanity.isInClass_zero_mod5",
+      "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_comb_ge",
+      "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_prime",
+      "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_one_two",
+      "ToeplitzCubeZeroE3.Sanity.witness_class_criterion",
+      "ToeplitzCubeZeroE3.Sanity.isToeplitz_T0_mod5",
+      "ToeplitzCubeZeroE3.Sanity.witness_inE3_prime_pow_mul",
+      "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_00_ne_one",
+      "ToeplitzCubeZeroE3.Sanity.not_isExoticToeplitz_zero_mod5",
+      "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00_ne_zero",
+      "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_char_three",
+      "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_10_0_ne_one",
+      "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_01",
+      "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_ge_five",
+      "ToeplitzCubeZeroE3.Sanity.witness_combMatrix_exotic_cube_zero",
+      "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00",
+      "ToeplitzCubeZeroE3.Sanity.witness_inE3_four_of_exists_sq_neg_one"
+    ],
+    "nonvacuous_witnesses": 18,
+    "positive_tests": 8,
+    "negative_tests": 8,
+    "errors": []
+  },
+  "declarations_verified": 107,
+  "axioms_stdout_sha256": "e6a0440d42d6e79657cd061e58514ed1d30f21700586e5af71df8f44a8f094e1",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ToeplitzCubeZeroE3.isToeplitz_iff_step": "∀ {F : Type} {m : Nat} (M : Matrix (Fin (instHAdd.hAdd m 1)) (Fin (instHAdd.hAdd m 1)) F),   Iff (ToeplitzCubeZeroE3.IsToeplitz M) (∀ (i j : Fin m), Eq (M i.succ j.succ) (M i.castSucc j.castSucc))",
+      "ToeplitzCubeZeroE3.toeplitz_sq_step": "∀ {F : Type} [inst : CommRing F] {m : Nat} (T : Matrix (Fin (instHAdd.hAdd m 1)) (Fin (instHAdd.hAdd m 1)) F),   ToeplitzCubeZeroE3.IsToeplitz T →     ∀ (i j : Fin m),       Eq         (instHSub.hSub (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T i.succ j.succ)           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T i.castSucc j.castSucc))         (instHSub.hSub (instHMul.hMul (T i.succ 0) (T 0 j.succ)) (instHMul.hMul (T 0 i.rev.succ) (T j.rev.succ 0)))",
+      "ToeplitzCubeZeroE3.isInClass_iff_minors_zero": "∀ {F : Type} [inst : Field F] {m : Nat} (T : Matrix (Fin (instHAdd.hAdd m 1)) (Fin (instHAdd.hAdd m 1)) F),   ToeplitzCubeZeroE3.IsToeplitz T →     Iff (ToeplitzCubeZeroE3.IsInClass T)       (∀ (k₁ k₂ : Fin m),         Eq (instHMul.hMul (T k₁.succ 0) (T 0 k₂.rev.succ)) (instHMul.hMul (T k₂.succ 0) (T 0 k₁.rev.succ)))",
+      "ToeplitzCubeZeroE3.rank_le_one_iff_minors_zero": "∀ {F : Type} [inst : Field F] {m : Nat} (A : Matrix (Fin 2) (Fin m) F),   Iff (instLENat.le A.rank 1)     (∀ (k₁ k₂ : Fin m), Eq (instHMul.hMul (A 0 k₁) (A 1 k₂)) (instHMul.hMul (A 0 k₂) (A 1 k₁)))",
+      "ToeplitzCubeZeroE3.class_criterion": "∀ (F : Type) [inst : Field F] (m : Nat) (T : Matrix (Fin (instHAdd.hAdd m 1)) (Fin (instHAdd.hAdd m 1)) F),   ToeplitzCubeZeroE3.IsToeplitz T →     And       (Iff (ToeplitzCubeZeroE3.IsInClass T)         (ToeplitzCubeZeroE3.IsToeplitz (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T)))       (Iff (ToeplitzCubeZeroE3.IsInClass T) (instLENat.le (ToeplitzCubeZeroE3.alphaBetaMatrix T).rank 1))",
+      "ToeplitzCubeZeroE3.isInClass_of_le_two": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le n 2 → ∀ (T : Matrix (Fin n) (Fin n) F), ToeplitzCubeZeroE3.IsToeplitz T → ToeplitzCubeZeroE3.IsInClass T",
+      "ToeplitzCubeZeroE3.not_inE3_one_two": "∀ (F : Type) [inst : Field F], And (Not (ToeplitzCubeZeroE3.InE3 F 1)) (Not (ToeplitzCubeZeroE3.InE3 F 2))",
+      "ToeplitzCubeZeroE3.div_lt_of_fin_mul": "∀ {k n : Nat} (i : Fin (instHMul.hMul k n)), instLTNat.lt (instHDiv.hDiv i.val k) n",
+      "ToeplitzCubeZeroE3.blowUpMatrix_mul": "∀ {F : Type} [inst : Field F] {n : Nat} (k : Nat) (hk : instLENat.le 1 k) (A B : Matrix (Fin n) (Fin n) F),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.blowUpMatrix k hk A)       (ToeplitzCubeZeroE3.blowUpMatrix k hk B))     (ToeplitzCubeZeroE3.blowUpMatrix k hk (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B))",
+      "ToeplitzCubeZeroE3.blowUpMatrix_zero": "∀ {F : Type} [inst : Field F] {n : Nat} (k : Nat) (hk : instLENat.le 1 k), Eq (ToeplitzCubeZeroE3.blowUpMatrix k hk 0) 0",
+      "ToeplitzCubeZeroE3.blowUpMatrix_isToeplitz": "∀ {F : Type} [inst : Field F] {n : Nat} (k : Nat) (hk : instLENat.le 1 k) (T : Matrix (Fin n) (Fin n) F),   ToeplitzCubeZeroE3.IsToeplitz T → ToeplitzCubeZeroE3.IsToeplitz (ToeplitzCubeZeroE3.blowUpMatrix k hk T)",
+      "ToeplitzCubeZeroE3.blowUpMatrix_not_isInClass": "∀ {F : Type} [inst : Field F] {n : Nat} (k : Nat) (hk : instLENat.le 1 k) (T : Matrix (Fin n) (Fin n) F),   Not (ToeplitzCubeZeroE3.IsInClass T) → Not (ToeplitzCubeZeroE3.IsInClass (ToeplitzCubeZeroE3.blowUpMatrix k hk T))",
+      "ToeplitzCubeZeroE3.inE3_mul": "∀ (F : Type) [inst : Field F] (n k : Nat),   instLENat.le 1 k → ToeplitzCubeZeroE3.InE3 F n → ToeplitzCubeZeroE3.InE3 F (instHMul.hMul k n)",
+      "ToeplitzCubeZeroE3.nilpotent_cube_zero_of_fin_three": "∀ {F : Type} [inst : Field F] (T : Matrix (Fin 3) (Fin 3) F) (k : Nat),   Eq (instHPow.hPow T k) 0 →     Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T) T) 0",
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": "∀ (F : Type) [inst : Field F] [CharP F 3] (T : Matrix (Fin 3) (Fin 3) F),   ToeplitzCubeZeroE3.IsToeplitz T → (Exists fun k => Eq (instHPow.hPow T k) 0) → ToeplitzCubeZeroE3.IsInClass T",
+      "ToeplitzCubeZeroE3.not_inE3_three_char_three": "∀ (F : Type) [inst : Field F] [CharP F 3], Not (ToeplitzCubeZeroE3.InE3 F 3)",
+      "ToeplitzCubeZeroE3.isToeplitz_of_sub": "∀ {F : Type} {n : Nat} (c : Int → F), ToeplitzCubeZeroE3.IsToeplitz fun i j => c (instHSub.hSub i.val.cast j.val.cast)",
+      "ToeplitzCubeZeroE3.inE3_three_of_six_ne_zero": "∀ (F : Type) [inst : Field F], Ne 6 0 → ToeplitzCubeZeroE3.InE3 F 3",
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": "∀ (F : Type) [inst : Field F], Ne 2 0 → (Exists fun i => Eq (instHPow.hPow i 2) (-1)) → ToeplitzCubeZeroE3.InE3 F 4",
+      "ToeplitzCubeZeroE3.rank_two_cube_zero": "∀ {F : Type} [inst : CommRing F] {n : Nat} (u₁ u₂ v₁ v₂ : Fin n → F),   Eq       (instHAdd.hAdd (Finset.univ.sum fun k => instHMul.hMul (v₁ k) (u₁ k))         (Finset.univ.sum fun k => instHMul.hMul (v₂ k) (u₂ k)))       0 →     Eq         (instHSub.hSub           (instHMul.hMul (Finset.univ.sum fun k => instHMul.hMul (v₁ k) (u₁ k))             (Finset.univ.sum fun k => instHMul.hMul (v₂ k) (u₂ k)))           (instHMul.hMul (Finset.univ.sum fun k => instHMul.hMul (v₁ k) (u₂ k))             (Finset.univ.sum fun k => instHMul.hMul (v₂ k) (u₁ k))))         0 →       have T := fun i j => instHAdd.hAdd (instHMul.hMul (u₁ i) (v₁ j)) (instHMul.hMul (u₂ i) (v₂ j));       Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T) T) 0",
+      "ToeplitzCubeZeroE3.two_mul_sum_fin_int": "∀ (n : Nat), Eq (instHMul.hMul 2 (Finset.univ.sum fun i => i.val.cast)) (instHMul.hMul n.cast (instHSub.hSub n.cast 1))",
+      "ToeplitzCubeZeroE3.six_mul_sum_sq_fin_int": "∀ (n : Nat),   Eq (instHMul.hMul 6 (Finset.univ.sum fun i => instHPow.hPow i.val.cast 2))     (instHMul.hMul (instHMul.hMul n.cast (instHSub.hSub n.cast 1)) (instHSub.hSub (instHMul.hMul 2 n.cast) 1))",
+      "ToeplitzCubeZeroE3.twelve_mul_Nval": "∀ (n : Nat),   Eq (instHMul.hMul 12 (ToeplitzCubeZeroE3.Nval n))     (instHMul.hMul (instHPow.hPow n.cast 2) (instHSub.hSub (instHPow.hPow n.cast 2) 1))",
+      "ToeplitzCubeZeroE3.diffMatrix_isToeplitz": "∀ (F : Type) [inst : Field F] (n : Nat), ToeplitzCubeZeroE3.IsToeplitz (ToeplitzCubeZeroE3.diffMatrix F n)",
+      "ToeplitzCubeZeroE3.diffMatrix_not_isInClass": "∀ (F : Type) [inst : Field F] {n : Nat},   instLENat.le 3 n → Ne n.cast 0 → Not (ToeplitzCubeZeroE3.IsInClass (ToeplitzCubeZeroE3.diffMatrix F n))",
+      "ToeplitzCubeZeroE3.diffMatrix_cube_zero": "∀ (F : Type) [inst : Field F] (n : Nat),   Eq (ToeplitzCubeZeroE3.Nval n).cast 0 →     Eq       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.diffMatrix F n)           (ToeplitzCubeZeroE3.diffMatrix F n))         (ToeplitzCubeZeroE3.diffMatrix F n))       0",
+      "ToeplitzCubeZeroE3.geomMatrix_isToeplitz": "∀ {F : Type} [inst : Field F] {ρ : F},   Ne ρ 0 → ∀ (n : Nat), ToeplitzCubeZeroE3.IsToeplitz (ToeplitzCubeZeroE3.geomMatrix ρ n)",
+      "ToeplitzCubeZeroE3.geomMatrix_not_isInClass": "∀ {F : Type} [inst : Field F] {ρ : F},   Ne ρ 0 →     Ne ρ 1 →       ∀ {n : Nat},         instLENat.le 3 n →           Ne (instHPow.hPow ρ n) 1 → Not (ToeplitzCubeZeroE3.IsInClass (ToeplitzCubeZeroE3.geomMatrix ρ n))",
+      "ToeplitzCubeZeroE3.geomMatrix_cube_zero": "∀ {F : Type} [inst : Field F] {ρ : F},   Ne ρ 0 →     ∀ {n : Nat},       instLENat.le 1 n →         Eq (instHPow.hPow (Finset.univ.sum fun k => instHPow.hPow ρ k.val) 2)             (instHMul.hMul (instHPow.hPow n.cast 2) (instHPow.hPow ρ (instHSub.hSub n 1))) →           Eq             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.geomMatrix ρ n)                 (ToeplitzCubeZeroE3.geomMatrix ρ n))               (ToeplitzCubeZeroE3.geomMatrix ρ n))             0",
+      "ToeplitzCubeZeroE3.exists_R_poly": "∀ (n : Nat),   instLENat.le 3 n →     have hZ := (Finset.range n).sum fun k => instHPow.hPow Polynomial.X k;     have QZ :=       instHSub.hSub (instHPow.hPow hZ 2)         (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (instHPow.hPow n.cast 2))           (instHPow.hPow Polynomial.X (instHSub.hSub n 1)));     Exists fun RZ =>       And RZ.Monic         (And (Eq RZ.natDegree (instHSub.hSub (instHMul.hMul 2 n) 4))           (And (Eq (Polynomial.eval 0 RZ) (ToeplitzCubeZeroE3.Nval n))             (Eq (QZ.comp (instHAdd.hAdd Polynomial.X 1)) (instHMul.hMul (instHPow.hPow Polynomial.X 2) RZ))))",
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 3 p → ∀ (n : Nat), instLENat.le 3 n → Not (Nat.instDvd.dvd p n) → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.card_filter_mod_eq": "∀ {p m b t : Nat},   instLENat.le 1 p →     instLENat.le 1 m →       instLTNat.lt b m →         instLTNat.lt t m →           Eq (Finset.filter (fun k => Eq (instHMod.hMod k.val m) t) Finset.univ).card             (ite (instLTNat.lt t b) p (instHSub.hSub p 1))",
+      "ToeplitzCubeZeroE3.card_filter_mod_eq_of_eq": "∀ {n p m b t : Nat},   Eq n (instHAdd.hAdd (instHMul.hMul (instHSub.hSub p 1) m) b) →     instLENat.le 1 p →       instLENat.le 1 m →         instLTNat.lt b m →           instLTNat.lt t m →             Eq (Finset.filter (fun k => Eq (instHMod.hMod k.val m) t) Finset.univ).card               (ite (instLTNat.lt t b) p (instHSub.hSub p 1))",
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": "∀ (F : Type) [inst : Field F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 3 p →     ∀ (n m : Nat),       instLTNat.lt n (instHMul.hMul p m) →         instLENat.le (instHMul.hMul (instHMul.hMul 2 p) m) (instHAdd.hAdd (instHMul.hMul 2 n) m) →           And (ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.combMatrix F n m))             (Eq               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul                 (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.combMatrix F n m)                   (ToeplitzCubeZeroE3.combMatrix F n m))                 (ToeplitzCubeZeroE3.combMatrix F n m))               0)",
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": "∀ (F : Type) [inst : Field F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 3 p →     ∀ (n : Nat),       instLENat.le (instHMul.hMul (instHMul.hMul 2 p) p) (instHAdd.hAdd n p) →         And           (ToeplitzCubeZeroE3.IsExoticToeplitz             (ToeplitzCubeZeroE3.combMatrix F n (instHAdd.hAdd (instHDiv.hDiv n p) 1)))           (And             (Eq               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul                 (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul                   (ToeplitzCubeZeroE3.combMatrix F n (instHAdd.hAdd (instHDiv.hDiv n p) 1))                   (ToeplitzCubeZeroE3.combMatrix F n (instHAdd.hAdd (instHDiv.hDiv n p) 1)))                 (ToeplitzCubeZeroE3.combMatrix F n (instHAdd.hAdd (instHDiv.hDiv n p) 1)))               0)             (ToeplitzCubeZeroE3.InE3 F n))",
+      "ToeplitzCubeZeroE3.zmod_sum_pow": "∀ {p : Nat} [inst : Fact (Nat.Prime p)] {m : Nat},   instLENat.le 1 m →     Eq (Finset.univ.sum fun x => instHPow.hPow x m) (ite (Nat.instDvd.dvd (instHSub.hSub p 1) m) (-1) 0)",
+      "ToeplitzCubeZeroE3.zmod_sum_inv": "∀ {p : Nat} [inst : Fact (Nat.Prime p)], instLENat.le 5 p → Eq (Finset.univ.sum fun x => (ZMod.instInv p).inv x) 0",
+      "ToeplitzCubeZeroE3.zmod_sum_inv_sq": "∀ {p : Nat} [inst : Fact (Nat.Prime p)],   instLENat.le 5 p → Eq (Finset.univ.sum fun x => instHPow.hPow ((ZMod.instInv p).inv x) 2) 0",
+      "ToeplitzCubeZeroE3.diff_kernel_mul_comm": "∀ {p : Nat} [inst : Fact (Nat.Prime p)] (f g : ZMod p → ZMod p),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (EquivLike.toFunLike.coe Matrix.of fun s t => f (instHSub.hSub t s))       (EquivLike.toFunLike.coe Matrix.of fun s t => g (instHSub.hSub t s)))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (EquivLike.toFunLike.coe Matrix.of fun s t => g (instHSub.hSub t s))       (EquivLike.toFunLike.coe Matrix.of fun s t => f (instHSub.hSub t s)))",
+      "ToeplitzCubeZeroE3.theoremRMatrix_isToeplitz": "∀ (p k : Nat), ToeplitzCubeZeroE3.IsToeplitz (ToeplitzCubeZeroE3.theoremRMatrix p k)",
+      "ToeplitzCubeZeroE3.prime_pow_sub_one_dvd": "∀ (p k : Nat), Int.instDvd.dvd (instHSub.hSub p.cast 1) (instHSub.hSub (instHPow.hPow p k).cast 1)",
+      "ToeplitzCubeZeroE3.theoremRMatrix_not_isInClass": "∀ {p : Nat} [inst : Fact (Nat.Prime p)],   instLENat.le 5 p →     ∀ {k : Nat}, instLENat.le 2 k → Not (ToeplitzCubeZeroE3.IsInClass (ToeplitzCubeZeroE3.theoremRMatrix p k))",
+      "ToeplitzCubeZeroE3.theoremRMatrix_cube_zero": "∀ {p : Nat} [inst : Fact (Nat.Prime p)],   instLENat.le 5 p →     ∀ {k : Nat},       instLENat.le 2 k →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.theoremRMatrix p k)               (ToeplitzCubeZeroE3.theoremRMatrix p k))             (ToeplitzCubeZeroE3.theoremRMatrix p k))           0",
+      "ToeplitzCubeZeroE3.theorem_R": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 5 p →     ∀ (k : Nat),       instLENat.le 2 k →         And (ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.theoremRMatrix p k))           (Eq             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (ToeplitzCubeZeroE3.theoremRMatrix p k)                 (ToeplitzCubeZeroE3.theoremRMatrix p k))               (ToeplitzCubeZeroE3.theoremRMatrix p k))             0)",
+      "ToeplitzCubeZeroE3.inE3_map": "∀ {K F : Type} [inst : Field K] [inst_1 : Field F] (φ : RingHom K F) {n : Nat},   ToeplitzCubeZeroE3.InE3 K n → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": "∀ (F : Type) [inst : Field F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 5 p →     ∀ (k m : Nat), instLENat.le 2 k → instLENat.le 1 m → ToeplitzCubeZeroE3.InE3 F (instHMul.hMul m (instHPow.hPow p k))",
+      "ToeplitzCubeZeroE3.factor_prime_pow": "∀ {p : Nat},   Nat.Prime p →     ∀ {n : Nat},       instLENat.le 1 n →         Exists fun a =>           Exists fun m =>             And (instLENat.le 1 m) (And (Not (Nat.instDvd.dvd p m)) (Eq n (instHMul.hMul (instHPow.hPow p a) m)))",
+      "ToeplitzCubeZeroE3.prop_L0": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 3 p →     And       (And (∀ (n : Nat), instLENat.le 3 n → Not (Nat.instDvd.dvd p n) → ToeplitzCubeZeroE3.InE3 F n)         (And           (∀ (n : Nat),             instLENat.le 1 n →               Nat.instDvd.dvd p n →                 Ne n p → Ne n (instHMul.hMul 2 p) → Ne n (instHMul.hMul p p) → ToeplitzCubeZeroE3.InE3 F n)           (And (Not (ToeplitzCubeZeroE3.InE3 F 1)) (Not (ToeplitzCubeZeroE3.InE3 F 2)))))       (And (instLENat.le 5 p → And (ToeplitzCubeZeroE3.InE3 F 3) (ToeplitzCubeZeroE3.InE3 F 4))         (Eq p 3 →           And (Not (ToeplitzCubeZeroE3.InE3 F 3)) (And (ToeplitzCubeZeroE3.InE3 F 4) (ToeplitzCubeZeroE3.InE3 F 5))))",
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 5 p → ∀ (n : Nat), instLENat.le 3 n → Ne n p → Ne n (instHMul.hMul 2 p) → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.e3_existence_char_three": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3],   And (Not (ToeplitzCubeZeroE3.InE3 F 1))     (And (Not (ToeplitzCubeZeroE3.InE3 F 2))       (And (Not (ToeplitzCubeZeroE3.InE3 F 3))         (∀ (n : Nat), instLENat.le 3 n → Ne n 3 → Ne n 6 → Ne n 9 → ToeplitzCubeZeroE3.InE3 F n)))",
+      "ToeplitzCubeZeroE3.mem_degreeLT_of_natDegree_lt": "∀ {F : Type} [inst : Field F] {f : Polynomial F} {m : Nat},   instLTNat.lt f.natDegree m → SetLike.instMembership.mem (Polynomial.degreeLT F m) f",
+      "ToeplitzCubeZeroE3.natDegree_lt_of_mem_degreeLT": "∀ {F : Type} [inst : Field F] {f : Polynomial F} {m : Nat},   instLTNat.lt 0 m → SetLike.instMembership.mem (Polynomial.degreeLT F m) f → instLTNat.lt f.natDegree m",
+      "ToeplitzCubeZeroE3.mul_mem_degreeLT": "∀ {F : Type} [inst : Field F] {f h : Polynomial F} {a b m : Nat},   instLENat.le f.natDegree a →     SetLike.instMembership.mem (Polynomial.degreeLT F b) h →       instLENat.le (instHAdd.hAdd a b) m → SetLike.instMembership.mem (Polynomial.degreeLT F m) (instHMul.hMul f h)",
+      "ToeplitzCubeZeroE3.mem_degreeLT_of_mul": "∀ {F : Type} [inst : Field F] {f v : Polynomial F} {m : Nat},   Ne f 0 →     SetLike.instMembership.mem (Polynomial.degreeLT F m) (instHMul.hMul f v) →       SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub m f.natDegree)) v",
+      "ToeplitzCubeZeroE3.sylvester_surjective": "∀ {F : Type} [inst : Field F] {Q R : Polynomial F},   IsCoprime Q R →     Ne R 0 →       ∀ {θ N : Nat},         instLENat.le Q.natDegree θ →           instLENat.le (instHAdd.hAdd θ R.natDegree) N →             ∀ {h : Polynomial F},               SetLike.instMembership.mem (Polynomial.degreeLT F N) h →                 Exists fun u =>                   And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub N θ)) u)                     (Exists fun v =>                       And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub N R.natDegree)) v)                         (Eq (instHAdd.hAdd (instHMul.hMul Q u) (instHMul.hMul R v)) h))",
+      "ToeplitzCubeZeroE3.catMap_apply": "∀ {F : Type} [inst : Field F] (n : Nat) (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F),   Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)     ((Finset.range n).sum fun j =>       LinearMap.instFunLike.coe (Polynomial.monomial j)         (LinearMap.instFunLike.coe lam           (instHMul.hMul (instHPow.hPow Polynomial.X (instHSub.hSub (instHSub.hSub n 1) j)) f)))",
+      "ToeplitzCubeZeroE3.coeff_catMap": "∀ {F : Type} [inst : Field F] (n : Nat) (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F) (m : Nat),   Eq (Finsupp.instFunLike.coe (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f).coeff m)     (ite (instLTNat.lt m n)       (LinearMap.instFunLike.coe lam         (instHMul.hMul (instHPow.hPow Polynomial.X (instHSub.hSub (instHSub.hSub n 1) m)) f))       0)",
+      "ToeplitzCubeZeroE3.catMap_mem": "∀ {F : Type} [inst : Field F] (n : Nat) (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F),   SetLike.instMembership.mem (Polynomial.degreeLT F n) (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)",
+      "ToeplitzCubeZeroE3.lam_mul_eq_sum": "∀ {F : Type} [inst : Field F] (n : Nat) (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F)   {h : Polynomial F},   SetLike.instMembership.mem (Polynomial.degreeLT F n) h →     Eq (LinearMap.instFunLike.coe lam (instHMul.hMul f h))       ((Finset.range n).sum fun i =>         instHMul.hMul (Finsupp.instFunLike.coe h.coeff i)           (LinearMap.instFunLike.coe lam (instHMul.hMul (instHPow.hPow Polynomial.X i) f)))",
+      "ToeplitzCubeZeroE3.coeff_catMap_mul": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F) {h : Polynomial F},       SetLike.instMembership.mem (Polynomial.degreeLT F n) h →         Eq           (Finsupp.instFunLike.coe             (instHMul.hMul (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) h).coeff (instHSub.hSub n 1))           (LinearMap.instFunLike.coe lam (instHMul.hMul f h))",
+      "ToeplitzCubeZeroE3.catMap_eq_zero_iff": "∀ {F : Type} [inst : Field F] {n : Nat} (lam : LinearMap (RingHom.id F) (Polynomial F) F) (f : Polynomial F),   Iff (Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0)     (∀ (h : Polynomial F),       SetLike.instMembership.mem (Polynomial.degreeLT F n) h → Eq (LinearMap.instFunLike.coe lam (instHMul.hMul f h)) 0)",
+      "ToeplitzCubeZeroE3.coeff_catMap_symm": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {f h : Polynomial F},       SetLike.instMembership.mem (Polynomial.degreeLT F n) f →         SetLike.instMembership.mem (Polynomial.degreeLT F n) h →           Eq             (Finsupp.instFunLike.coe               (instHMul.hMul (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) h).coeff               (instHSub.hSub n 1))             (Finsupp.instFunLike.coe               (instHMul.hMul f (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) h)).coeff               (instHSub.hSub n 1))",
+      "ToeplitzCubeZeroE3.lam_range_mul_range": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F),       (∀ (f : Polynomial F),           SetLike.instMembership.mem (Polynomial.degreeLT F n) f →             Eq               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))               0) →         ∀ {a b : Polynomial F},           SetLike.instMembership.mem (Polynomial.degreeLT F n) a →             SetLike.instMembership.mem (Polynomial.degreeLT F n) b →               Eq                 (LinearMap.instFunLike.coe lam                   (instHMul.hMul (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) a)                     (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) b)))                 0",
+      "ToeplitzCubeZeroE3.mem_range_of_orth": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {f : Polynomial F},       SetLike.instMembership.mem (Polynomial.degreeLT F n) f →         (∀ (h : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) h →               Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) h) 0 →                 Eq (Finsupp.instFunLike.coe (instHMul.hMul f h).coeff (instHSub.hSub n 1)) 0) →           Exists fun a =>             And (SetLike.instMembership.mem (Polynomial.degreeLT F n) a)               (Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) a) f)",
+      "ToeplitzCubeZeroE3.finrank_map_add_finrank_inf_ker": "∀ {F : Type} [inst : Field F] {V W : Type} [inst_1 : AddCommGroup V] [inst_2 : Module F V] [inst_3 : AddCommGroup W]   [inst_4 : Module F W] (f : LinearMap (RingHom.id F) V W) (U : Submodule F V)   [FiniteDimensional F (Subtype fun x => SetLike.instMembership.mem U x)],   Eq     (instHAdd.hAdd (Module.finrank F (Subtype fun x => SetLike.instMembership.mem (Submodule.map f U) x))       (Module.finrank F (Subtype fun x => SetLike.instMembership.mem (Submodule.instMin.min U f.ker) x)))     (Module.finrank F (Subtype fun x => SetLike.instMembership.mem U x))",
+      "ToeplitzCubeZeroE3.finiteDimensional_degreeLT": "∀ {F : Type} [inst : Field F] (n : Nat),   FiniteDimensional F (Subtype fun x => SetLike.instMembership.mem (Polynomial.degreeLT F n) x)",
+      "ToeplitzCubeZeroE3.finrank_degreeLT_eq": "∀ {F : Type} [inst : Field F] (n : Nat),   Eq (Module.finrank F (Subtype fun x => SetLike.instMembership.mem (Polynomial.degreeLT F n) x)) n",
+      "ToeplitzCubeZeroE3.rank_bounds": "∀ {F : Type} [inst : Field F] {n : Nat} (lam : LinearMap (RingHom.id F) (Polynomial F) F),   (∀ (f : Polynomial F),       SetLike.instMembership.mem (Polynomial.degreeLT F n) f →         Eq           (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)             (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))           0) →     And       (Eq         (instHAdd.hAdd           (Module.finrank F             (Subtype fun x =>               SetLike.instMembership.mem (Submodule.map (ToeplitzCubeZeroE3.catMap n lam) (Polynomial.degreeLT F n)) x))           (Module.finrank F             (Subtype fun x =>               SetLike.instMembership.mem                 (Submodule.instMin.min (Polynomial.degreeLT F n) (ToeplitzCubeZeroE3.catMap n lam).ker) x)))         n)       (And         (instLENat.le           (Module.finrank F             (Subtype fun x =>               SetLike.instMembership.mem (Submodule.map (ToeplitzCubeZeroE3.catMap n lam) (Polynomial.degreeLT F n)) x))           (instHMul.hMul 2             (Module.finrank F               (Subtype fun x =>                 SetLike.instMembership.mem                   (Submodule.instMin.min (Submodule.map (ToeplitzCubeZeroE3.catMap n lam) (Polynomial.degreeLT F n))                     (ToeplitzCubeZeroE3.catMap n lam).ker)                   x))))         (instLENat.le           (Module.finrank F             (Subtype fun x =>               SetLike.instMembership.mem                 (Submodule.instMin.min (Submodule.map (ToeplitzCubeZeroE3.catMap n lam) (Polynomial.degreeLT F n))                   (ToeplitzCubeZeroE3.catMap n lam).ker)                 x))           (Module.finrank F             (Subtype fun x =>               SetLike.instMembership.mem                 (Submodule.instMin.min (Polynomial.degreeLT F n) (ToeplitzCubeZeroE3.catMap n lam).ker) x))))",
+      "ToeplitzCubeZeroE3.exists_gcd_factor": "∀ {F : Type} [inst : Field F] {g f : Polynomial F},   Ne g 0 →     Exists fun G =>       Exists fun g' =>         Exists fun f' => And (Eq g (instHMul.hMul G g')) (And (Eq f (instHMul.hMul G f')) (IsCoprime g' f'))",
+      "ToeplitzCubeZeroE3.exists_generator": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F),       (Exists fun f =>           And (SetLike.instMembership.mem (Polynomial.degreeLT F n) f)             (And (Ne f 0) (Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0))) →         Exists fun k =>           Exists fun g =>             And (Ne g 0)               (And (instLENat.le g.natDegree k)                 (And (instLENat.le k (instHSub.hSub n 1))                   (And                     (∀ (h : Polynomial F),                       SetLike.instMembership.mem                           (Polynomial.degreeLT F (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) 1) k)) h →                         Eq (LinearMap.instFunLike.coe lam (instHMul.hMul g h)) 0)                     (∀ (f : Polynomial F),                       SetLike.instMembership.mem (Polynomial.degreeLT F n) f →                         Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                           Exists fun u =>                             And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                               (Eq f (instHMul.hMul g u))))))",
+      "ToeplitzCubeZeroE3.coeff_X_mul_derivative": "∀ {F : Type} [inst : Field F] (f : Polynomial F) (m : Nat),   Eq (Finsupp.instFunLike.coe (instHMul.hMul Polynomial.X (LinearMap.instFunLike.coe Polynomial.derivative f)).coeff m)     (instHMul.hMul (Finsupp.instFunLike.coe f.coeff m) m.cast)",
+      "ToeplitzCubeZeroE3.natDegree_X_mul_derivative_le": "∀ {F : Type} [inst : Field F] (f : Polynomial F),   instLENat.le (instHMul.hMul Polynomial.X (LinearMap.instFunLike.coe Polynomial.derivative f)).natDegree f.natDegree",
+      "ToeplitzCubeZeroE3.natDegree_cast_eq_of_wronskian": "∀ {F : Type} [inst : Field F] {A D : Polynomial F},   Ne A 0 → Ne D 0 → Eq (A.wronskian D) 0 → Eq A.natDegree.cast D.natDegree.cast",
+      "ToeplitzCubeZeroE3.exists_sub_of_wronskian": "∀ {F : Type} [inst : Field F] {A B : Polynomial F},   Ne A 0 →     Eq (A.wronskian B) 0 →       Exists fun κ =>         Exists fun D =>           And (Eq B (instHAdd.hAdd (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C κ) A) D))             (And (Eq (Finsupp.instFunLike.coe D.coeff A.natDegree) 0) (Eq (A.wronskian D) 0))",
+      "ToeplitzCubeZeroE3.proportional_of_wronskian": "∀ {F : Type} [inst : Field F] {p : Nat} [CharP F p] {A B : Polynomial F},   Ne A 0 →     instLTNat.lt A.natDegree p →       instLTNat.lt B.natDegree p →         Eq (A.wronskian B) 0 → Exists fun κ => Eq B (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C κ) A)",
+      "ToeplitzCubeZeroE3.split_at": "∀ {F : Type} [inst : Field F] (P : Polynomial F) (n : Nat),   Exists fun A =>     Exists fun B =>       And (Eq P (instHAdd.hAdd B (instHMul.hMul (instHPow.hPow Polynomial.X n) A)))         (And           (∀ (m : Nat), instLTNat.lt m n → Eq (Finsupp.instFunLike.coe B.coeff m) (Finsupp.instFunLike.coe P.coeff m))           (And (∀ (m : Nat), instLENat.le n m → Eq (Finsupp.instFunLike.coe B.coeff m) 0)             (∀ (m : Nat),               Eq (Finsupp.instFunLike.coe A.coeff m) (Finsupp.instFunLike.coe P.coeff (instHAdd.hAdd m n)))))",
+      "ToeplitzCubeZeroE3.natDegree_add_le_of_coeff": "∀ {F : Type} [inst : Field F] {A : Polynomial F},   Ne A 0 →     ∀ {c N : Nat},       (∀ (m : Nat), Ne (Finsupp.instFunLike.coe A.coeff m) 0 → instLENat.le (instHAdd.hAdd m c) N) →         instLENat.le (instHAdd.hAdd A.natDegree c) N",
+      "ToeplitzCubeZeroE3.le_natDegree_of_dvd": "∀ {F : Type} [inst : Field F] {g P : Polynomial F}, Ne P 0 → semigroupDvd.dvd g P → instLENat.le g.natDegree P.natDegree",
+      "ToeplitzCubeZeroE3.exists_vanishing": "∀ {F : Type} [inst : Field F] (V : Submodule F (Polynomial F))   [FiniteDimensional F (Subtype fun x => SetLike.instMembership.mem V x)] (g : Polynomial F),   instLENat.le 1 (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x)) →     ∀ (s : Fin (instHSub.hSub (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x)) 1) → Nat),       Exists fun f =>         And (SetLike.instMembership.mem V f)           (And (Ne f 0)             (∀ (i : Fin (instHSub.hSub (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x)) 1)),               Eq (Finsupp.instFunLike.coe (instHMul.hMul g f).coeff (s i)) 0))",
+      "ToeplitzCubeZeroE3.exists_minimal_solution": "∀ {F : Type} [inst : Field F] {n k : Nat} {g : Polynomial F} (V : Submodule F (Polynomial F))   [FiniteDimensional F (Subtype fun x => SetLike.instMembership.mem V x)],   Ne g 0 →     instLENat.le g.natDegree k →       instLENat.le 1 k →         instLENat.le k (instHSub.hSub n 1) →           instLENat.le k (instHMul.hMul 2 (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x))) →             Eq n.cast 0 →               (∀ (f : Polynomial F),                   SetLike.instMembership.mem V f →                     Exists fun u =>                       And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                         (Eq f (instHMul.hMul g u))) →                 (∀ (f : Polynomial F),                     SetLike.instMembership.mem V f →                       ∀ (m : Nat),                         instLENat.le k m →                           instLTNat.lt m n → Eq (Finsupp.instFunLike.coe (instHMul.hMul g f).coeff m) 0) →                   Exists fun u =>                     Exists fun A =>                       Exists fun B =>                         And (Ne u 0)                           (And                             (Eq (instHMul.hMul g (instHMul.hMul g u))                               (instHAdd.hAdd B (instHMul.hMul (instHPow.hPow Polynomial.X n) A)))                             (And                               (∀ (m : Nat),                                 Ne (Finsupp.instFunLike.coe B.coeff m) 0 →                                   instLENat.le                                     (instHAdd.hAdd m                                       (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x)))                                     k)                               (And                                 (∀ (m : Nat),                                   Ne (Finsupp.instFunLike.coe A.coeff m) 0 →                                     instLENat.le                                       (instHAdd.hAdd m                                         (instHAdd.hAdd k                                           (Module.finrank F (Subtype fun x => SetLike.instMembership.mem V x))))                                       (instHMul.hMul 2 g.natDegree))                                 (Eq (A.wronskian B) 0))))",
+      "ToeplitzCubeZeroE3.lam_eq_zero_of_X_pow": "∀ {F : Type} [inst : Field F] (lam : LinearMap (RingHom.id F) (Polynomial F) F) (q : Polynomial F) (N : Nat),   (∀ (m : Nat),       instLTNat.lt m N → Eq (LinearMap.instFunLike.coe lam (instHMul.hMul q (instHPow.hPow Polynomial.X m))) 0) →     ∀ (f : Polynomial F),       SetLike.instMembership.mem (Polynomial.degreeLT F N) f → Eq (LinearMap.instFunLike.coe lam (instHMul.hMul q f)) 0",
+      "ToeplitzCubeZeroE3.lam_mul_eq_zero_of_orth": "∀ {F : Type} [inst : Field F] {n k : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {g : Polynomial F},       (∀ (f : Polynomial F),           SetLike.instMembership.mem (Polynomial.degreeLT F n) f →             Eq               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))               0) →         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                 Exists fun u =>                   And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                     (Eq f (instHMul.hMul g u))) →           ∀ {φ ψ : Polynomial F},             SetLike.instMembership.mem (Polynomial.degreeLT F n) φ →               SetLike.instMembership.mem (Polynomial.degreeLT F n) ψ →                 (∀ (u : Polynomial F),                     SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u →                       Eq (Finsupp.instFunLike.coe (instHMul.hMul φ (instHMul.hMul g u)).coeff (instHSub.hSub n 1)) 0) →                   (∀ (u : Polynomial F),                       SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u →                         Eq (Finsupp.instFunLike.coe (instHMul.hMul ψ (instHMul.hMul g u)).coeff (instHSub.hSub n 1))                           0) →                     Eq (LinearMap.instFunLike.coe lam (instHMul.hMul φ ψ)) 0",
+      "ToeplitzCubeZeroE3.infinity_obstruction": "∀ {F : Type} [inst : Field F] {n k : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {g : Polynomial F},       (∀ (f : Polynomial F),           SetLike.instMembership.mem (Polynomial.degreeLT F n) f →             Eq               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))               0) →         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                 Exists fun u =>                   And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                     (Eq f (instHMul.hMul g u))) →           (∀ (h : Polynomial F),               SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) 1) k))                   h →                 Eq (LinearMap.instFunLike.coe lam (instHMul.hMul g h)) 0) →             Ne g 0 →               instLENat.le 1 k →                 instLENat.le k (instHSub.hSub n 1) →                   instLENat.le (instHMul.hMul 4 g.natDegree) k →                     ∀ (f : Polynomial F),                       SetLike.instMembership.mem (Polynomial.degreeLT F n) f → Eq (LinearMap.instFunLike.coe lam f) 0",
+      "ToeplitzCubeZeroE3.point_obstruction": "∀ {F : Type} [inst : Field F] {n k : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {g : Polynomial F},       (∀ (f : Polynomial F),           SetLike.instMembership.mem (Polynomial.degreeLT F n) f →             Eq               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))               0) →         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                 Exists fun u =>                   And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                     (Eq f (instHMul.hMul g u))) →           (∀ (h : Polynomial F),               SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) 1) k))                   h →                 Eq (LinearMap.instFunLike.coe lam (instHMul.hMul g h)) 0) →             Ne g 0 →               instLENat.le g.natDegree k →                 instLENat.le k (instHSub.hSub n 1) →                   ∀ {κ : F} {g₁ gs c K Y : Polynomial F},                     Eq g (instHMul.hMul g₁ gs) →                       Eq (instHAdd.hAdd (instHPow.hPow Polynomial.X n) (RingHom.instFunLike.coe Polynomial.C κ))                           (instHMul.hMul g₁ c) →                         Eq (instHMul.hMul g₁ K) (instHMul.hMul (instHPow.hPow c 2) Y) →                           IsCoprime gs K →                             Ne Y 0 →                               instLENat.le (instHAdd.hAdd (instHAdd.hAdd k 1) Y.natDegree)                                   (instHMul.hMul 3 g₁.natDegree) →                                 ∀ (h : Polynomial F),                                   SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n 1)) h →                                     Eq                                       (LinearMap.instFunLike.coe lam                                         (instHMul.hMul                                           (instHAdd.hAdd (instHPow.hPow Polynomial.X n)                                             (RingHom.instFunLike.coe Polynomial.C κ))                                           h))                                       0",
+      "ToeplitzCubeZeroE3.pow_sub_dvd_of_dvd": "∀ {F : Type} [inst : Field F] {x A : Polynomial F},   Ne x 0 →     ∀ {a p : Nat},       semigroupDvd.dvd (instHPow.hPow x a) (instHMul.hMul A (instHPow.hPow x p)) →         semigroupDvd.dvd (instHPow.hPow x (instHSub.hSub a p)) A",
+      "ToeplitzCubeZeroE3.not_dvd_coprime": "∀ {F : Type} [inst : Field F] (ρ : F) {q : Polynomial F},   Not (semigroupDvd.dvd (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C ρ)) q) →     IsCoprime q (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C ρ))",
+      "ToeplitzCubeZeroE3.one_point": "∀ {F : Type} [inst : Field F] {n k d : Nat},   instLENat.le 1 n →     ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {g : Polynomial F},       (∀ (f : Polynomial F),           SetLike.instMembership.mem (Polynomial.degreeLT F n) f →             Eq               (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))               0) →         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                 Exists fun u =>                   And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                     (Eq f (instHMul.hMul g u))) →           (∀ (h : Polynomial F),               SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) 1) k))                   h →                 Eq (LinearMap.instFunLike.coe lam (instHMul.hMul g h)) 0) →             Ne g 0 →               instLENat.le g.natDegree k →                 instLENat.le k (instHSub.hSub n 1) →                   instLENat.le 1 k →                     instLENat.le (instHMul.hMul 3 k) (instHMul.hMul 2 n) →                       ∀ {κ ρ : F},                         Eq (instHAdd.hAdd (instHPow.hPow Polynomial.X n) (RingHom.instFunLike.coe Polynomial.C κ))                             (instHPow.hPow (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C ρ)) n) →                           ∀ {u A : Polynomial F},                             Ne A 0 →                               instLENat.le (instHAdd.hAdd A.natDegree (instHAdd.hAdd k d))                                   (instHMul.hMul 2 g.natDegree) →                                 Eq (instHMul.hMul g (instHMul.hMul g u))                                     (instHMul.hMul                                       (instHAdd.hAdd (instHPow.hPow Polynomial.X n)                                         (RingHom.instFunLike.coe Polynomial.C κ))                                       A) →                                   ∀ (h : Polynomial F),                                     SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n 1)) h →                                       Eq                                         (LinearMap.instFunLike.coe lam                                           (instHMul.hMul                                             (instHAdd.hAdd (instHPow.hPow Polynomial.X n)                                               (RingHom.instFunLike.coe Polynomial.C κ))                                             h))                                         0",
+      "ToeplitzCubeZeroE3.two_point": "∀ {F : Type} [inst : Field F] {n p k d : Nat},   instLENat.le 1 n →     Eq n (instHMul.hMul 2 p) →       ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F) {g : Polynomial F},         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                     (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))                 0) →           (∀ (f : Polynomial F),               SetLike.instMembership.mem (Polynomial.degreeLT F n) f →                 Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f) 0 →                   Exists fun u =>                     And (SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n k)) u)                       (Eq f (instHMul.hMul g u))) →             (∀ (h : Polynomial F),                 SetLike.instMembership.mem                     (Polynomial.degreeLT F (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) 1) k)) h →                   Eq (LinearMap.instFunLike.coe lam (instHMul.hMul g h)) 0) →               Ne g 0 →                 instLENat.le g.natDegree k →                   instLENat.le k (instHSub.hSub n 1) →                     instLENat.le 1 k →                       instLENat.le k (instHMul.hMul 2 d) →                         instLENat.le (instHMul.hMul 3 k) (instHMul.hMul 2 n) →                           ∀ {κ ρ σ : F},                             Ne ρ σ →                               Eq (instHAdd.hAdd (instHPow.hPow Polynomial.X n) (RingHom.instFunLike.coe Polynomial.C κ))                                   (instHMul.hMul                                     (instHPow.hPow (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C ρ))                                       p)                                     (instHPow.hPow (instHSub.hSub Polynomial.X (RingHom.instFunLike.coe Polynomial.C σ))                                       p)) →                                 ∀ {u A : Polynomial F},                                   Ne A 0 →                                     instLENat.le (instHAdd.hAdd A.natDegree (instHAdd.hAdd k d))                                         (instHMul.hMul 2 g.natDegree) →                                       Eq (instHMul.hMul g (instHMul.hMul g u))                                           (instHMul.hMul                                             (instHAdd.hAdd (instHPow.hPow Polynomial.X n)                                               (RingHom.instFunLike.coe Polynomial.C κ))                                             A) →                                         ∀ (h : Polynomial F),                                           SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n 1)) h →                                             Eq                                               (LinearMap.instFunLike.coe lam                                                 (instHMul.hMul                                                   (instHAdd.hAdd (instHPow.hPow Polynomial.X n)                                                     (RingHom.instFunLike.coe Polynomial.C κ))                                                   h))                                               0",
+      "ToeplitzCubeZeroE3.wronskianRigid_of_le_two_mul": "∀ {F : Type} [inst : Field F] {n p : Nat} [CharP F p],   instLENat.le 1 p → instLENat.le n (instHMul.hMul 2 p) → ToeplitzCubeZeroE3.WronskianRigid F n",
+      "ToeplitzCubeZeroE3.eq_of_derivative_eq_zero_three": "∀ {F : Type} [inst : Field F] [CharP F 3] {g : Polynomial F},   Eq (LinearMap.instFunLike.coe Polynomial.derivative g) 0 →     instLENat.le g.natDegree 6 →       Eq g         (instHAdd.hAdd           (instHAdd.hAdd (RingHom.instFunLike.coe Polynomial.C (Finsupp.instFunLike.coe g.coeff 0))             (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (Finsupp.instFunLike.coe g.coeff 3))               (instHPow.hPow Polynomial.X 3)))           (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (Finsupp.instFunLike.coe g.coeff 6))             (instHPow.hPow Polynomial.X 6)))",
+      "ToeplitzCubeZeroE3.wronskianRigid_nine": "∀ {F : Type} [inst : Field F] [CharP F 3], ToeplitzCubeZeroE3.WronskianRigid F 9",
+      "ToeplitzCubeZeroE3.core_dichotomy": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     Eq n.cast 0 →       ∀ (lam : LinearMap (RingHom.id F) (Polynomial F) F),         (∀ (f : Polynomial F),             SetLike.instMembership.mem (Polynomial.degreeLT F n) f →               Eq                 (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                   (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam)                     (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n lam) f)))                 0) →           ToeplitzCubeZeroE3.SplitsInPowers F n →             ToeplitzCubeZeroE3.WronskianRigid F n →               Or                 (∀ (f : Polynomial F),                   SetLike.instMembership.mem (Polynomial.degreeLT F n) f → Eq (LinearMap.instFunLike.coe lam f) 0)                 (Exists fun κ =>                   ∀ (h : Polynomial F),                     SetLike.instMembership.mem (Polynomial.degreeLT F (instHSub.hSub n 1)) h →                       Eq                         (LinearMap.instFunLike.coe lam                           (instHMul.hMul                             (instHAdd.hAdd (instHPow.hPow Polynomial.X n) (RingHom.instFunLike.coe Polynomial.C κ)) h))                         0)",
+      "ToeplitzCubeZeroE3.toeplitzSymbol_eq": "∀ {F : Type} [inst : Field F] {n : Nat} {T : Matrix (Fin n) (Fin n) F},   ToeplitzCubeZeroE3.IsToeplitz T →     ∀ (i j : Fin n),       Eq (ToeplitzCubeZeroE3.toeplitzSymbol T (instHAdd.hAdd i.val (instHSub.hSub (instHSub.hSub n 1) j.val))) (T i j)",
+      "ToeplitzCubeZeroE3.toeplitzFunctional_X_pow": "∀ {F : Type} [inst : Field F] {n : Nat} (T : Matrix (Fin n) (Fin n) F) {a : Nat},   instLTNat.lt a (instHSub.hSub (instHMul.hMul 2 n) 1) →     Eq (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.toeplitzFunctional T) (instHPow.hPow Polynomial.X a))       (ToeplitzCubeZeroE3.toeplitzSymbol T a)",
+      "ToeplitzCubeZeroE3.coeff_columnPoly": "∀ {F : Type} [inst : Field F] {n : Nat} (v : Fin n → F) (m : Nat),   Eq (Finsupp.instFunLike.coe (ToeplitzCubeZeroE3.columnPoly v).coeff m)     (if h : instLTNat.lt m n then v ⟨instHSub.hSub (instHSub.hSub n 1) m, ⋯⟩ else 0)",
+      "ToeplitzCubeZeroE3.catMap_columnPoly": "∀ {F : Type} [inst : Field F] {n : Nat} {T : Matrix (Fin n) (Fin n) F},   ToeplitzCubeZeroE3.IsToeplitz T →     ∀ (v : Fin n → F),       Eq         (LinearMap.instFunLike.coe (ToeplitzCubeZeroE3.catMap n (ToeplitzCubeZeroE3.toeplitzFunctional T))           (ToeplitzCubeZeroE3.columnPoly v))         (ToeplitzCubeZeroE3.columnPoly (T.mulVec v))",
+      "ToeplitzCubeZeroE3.exists_columnPoly": "∀ {F : Type} [inst : Field F] {n : Nat} {f : Polynomial F},   SetLike.instMembership.mem (Polynomial.degreeLT F n) f → Exists fun v => Eq (ToeplitzCubeZeroE3.columnPoly v) f",
+      "ToeplitzCubeZeroE3.isInClass_of_core": "∀ {F : Type} [inst : Field F] {n : Nat},   instLENat.le 1 n →     Eq n.cast 0 →       ∀ (T : Matrix (Fin n) (Fin n) F),         ToeplitzCubeZeroE3.IsToeplitz T →           Eq               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul T T)                 T)               0 →             ToeplitzCubeZeroE3.SplitsInPowers F n →               ToeplitzCubeZeroE3.WronskianRigid F n → ToeplitzCubeZeroE3.IsInClass T",
+      "ToeplitzCubeZeroE3.isInClass_of_map": "∀ {F : Type} [inst : Field F] {K : Type} [inst_1 : Field K] (φ : RingHom F K) {n : Nat},   instLENat.le 1 n →     ∀ (T : Matrix (Fin n) (Fin n) F),       ToeplitzCubeZeroE3.IsToeplitz T →         ToeplitzCubeZeroE3.IsInClass (T.map (RingHom.instFunLike.coe φ)) → ToeplitzCubeZeroE3.IsInClass T",
+      "ToeplitzCubeZeroE3.not_inE3_of_closure": "∀ {F : Type} [inst : Field F] {n : Nat},   Eq n.cast 0 →     ToeplitzCubeZeroE3.SplitsInPowers (AlgebraicClosure F) n →       ToeplitzCubeZeroE3.WronskianRigid (AlgebraicClosure F) n → Not (ToeplitzCubeZeroE3.InE3 F n)",
+      "ToeplitzCubeZeroE3.splitsInPowers_prime_pow": "∀ (K : Type) [inst : Field K] [IsAlgClosed K] (p : Nat) [Fact (Nat.Prime p)] [CharP K p] (j : Nat),   ToeplitzCubeZeroE3.SplitsInPowers K (instHPow.hPow p j)",
+      "ToeplitzCubeZeroE3.splitsInPowers_two_mul_prime": "∀ (K : Type) [inst : Field K] [IsAlgClosed K] (p : Nat) [Fact (Nat.Prime p)] [CharP K p],   instLENat.le 3 p → ToeplitzCubeZeroE3.SplitsInPowers K (instHMul.hMul 2 p)",
+      "ToeplitzCubeZeroE3.not_inE3_prime": "∀ (F : Type) [inst : Field F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p], Not (ToeplitzCubeZeroE3.InE3 F p)",
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": "∀ (F : Type) [inst : Field F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 3 p → Not (ToeplitzCubeZeroE3.InE3 F (instHMul.hMul 2 p))",
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": "∀ (F : Type) [inst : Field F] [CharP F 3], Not (ToeplitzCubeZeroE3.InE3 F 9)",
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : Nat) [Fact (Nat.Prime p)] [CharP F p],   instLENat.le 5 p →     ∀ (n : Nat), Iff (ToeplitzCubeZeroE3.InE3 F n) (And (instLENat.le 3 n) (And (Ne n p) (Ne n (instHMul.hMul 2 p))))",
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3] (n : Nat),   Iff (ToeplitzCubeZeroE3.InE3 F n) (And (instLENat.le 3 n) (And (Ne n 3) (And (Ne n 6) (Ne n 9))))"
+    },
+    "verify_axiom_queries_count": 107,
+    "trusted_definition_surface": [
+      "ToeplitzCubeZeroE3.InE3 (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.IsInClass (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.IsToeplitz (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.Nval (ToeplitzCubeZeroE3.Families)",
+      "ToeplitzCubeZeroE3.SplitsInPowers (ToeplitzCubeZeroE3.Apolar)",
+      "ToeplitzCubeZeroE3.WronskianRigid (ToeplitzCubeZeroE3.Apolar)",
+      "ToeplitzCubeZeroE3.alphaBetaMatrix (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.alphaBetaMatrix._proof_1 (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.alphaBetaMatrix._proof_2 (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.blowUpMatrix (ToeplitzCubeZeroE3.Basic)",
+      "ToeplitzCubeZeroE3.catMap (ToeplitzCubeZeroE3.Apolar)",
+      "ToeplitzCubeZeroE3.catMap._proof_1 (ToeplitzCubeZeroE3.Apolar)",
+      "ToeplitzCubeZeroE3.catMap._proof_2 (ToeplitzCubeZeroE3.Apolar)",
+      "ToeplitzCubeZeroE3.columnPoly (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.combMatrix (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.diffMatrix (ToeplitzCubeZeroE3.Families)",
+      "ToeplitzCubeZeroE3.geomMatrix (ToeplitzCubeZeroE3.Families)",
+      "ToeplitzCubeZeroE3.theoremRMatrix (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.theoremRSymbol (ToeplitzCubeZeroE3.Defs)",
+      "ToeplitzCubeZeroE3.toeplitzFunctional (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.toeplitzFunctional._proof_1 (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.toeplitzSymbol (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.toeplitzSymbol._proof_2 (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.toeplitzSymbol._proof_4 (ToeplitzCubeZeroE3.NoGo)",
+      "ToeplitzCubeZeroE3.toeplitzSymbol._proof_6 (ToeplitzCubeZeroE3.NoGo)"
+    ],
+    "custom_definition_count": 26,
+    "spec_comparator_checked": 26,
+    "spec_comparator_theorems_checked": 18,
+    "spec_comparator_definitions_checked": 8,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (n : ℕ), ToeplitzCubeZeroE3.InE3 F n ↔ 3 ≤ n ∧ n ≠ p ∧ n ≠ 2 * p",
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3] (n : ℕ), ToeplitzCubeZeroE3.InE3 F n ↔ 3 ≤ n ∧ n ≠ 3 ∧ n ≠ 6 ∧ n ≠ 9",
+      "ToeplitzCubeZeroE3.not_inE3_prime": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], ¬ToeplitzCubeZeroE3.InE3 F p",
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ¬ToeplitzCubeZeroE3.InE3 F (2 * p)",
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": "∀ (F : Type) [inst : Field F] [CharP F 3], ¬ToeplitzCubeZeroE3.InE3 F 9",
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (n : ℕ), 3 ≤ n → n ≠ p → n ≠ 2 * p → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.e3_existence_char_three": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] [CharP F 3], ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2 ∧ ¬ToeplitzCubeZeroE3.InE3 F 3 ∧ ∀ (n : ℕ), 3 ≤ n → n ≠ 3 → n ≠ 6 → n ≠ 9 → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.theorem_R": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 5 ≤ p → ∀ (k : ℕ), 2 ≤ k → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.theoremRMatrix p k) ∧ ToeplitzCubeZeroE3.theoremRMatrix p k * ToeplitzCubeZeroE3.theoremRMatrix p k * ToeplitzCubeZeroE3.theoremRMatrix p k = 0",
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 5 ≤ p → ∀ (k m : ℕ), 2 ≤ k → 1 ≤ m → ToeplitzCubeZeroE3.InE3 F (m * p ^ k)",
+      "ToeplitzCubeZeroE3.prop_L0": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ((∀ (n : ℕ), 3 ≤ n → ¬p ∣ n → ToeplitzCubeZeroE3.InE3 F n) ∧ (∀ (n : ℕ), 1 ≤ n → p ∣ n → n ≠ p → n ≠ 2 * p → n ≠ p * p → ToeplitzCubeZeroE3.InE3 F n) ∧ ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2) ∧ (5 ≤ p → ToeplitzCubeZeroE3.InE3 F 3 ∧ ToeplitzCubeZeroE3.InE3 F 4) ∧ (p = 3 → ¬ToeplitzCubeZeroE3.InE3 F 3 ∧ ToeplitzCubeZeroE3.InE3 F 4 ∧ ToeplitzCubeZeroE3.InE3 F 5)",
+      "ToeplitzCubeZeroE3.class_criterion": "∀ (F : Type) [inst : Field F] (m : ℕ) (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F), ToeplitzCubeZeroE3.IsToeplitz T → (ToeplitzCubeZeroE3.IsInClass T ↔ ToeplitzCubeZeroE3.IsToeplitz (T * T)) ∧ (ToeplitzCubeZeroE3.IsInClass T ↔ (ToeplitzCubeZeroE3.alphaBetaMatrix T).rank ≤ 1)",
+      "ToeplitzCubeZeroE3.not_inE3_one_two": "∀ (F : Type) [inst : Field F], ¬ToeplitzCubeZeroE3.InE3 F 1 ∧ ¬ToeplitzCubeZeroE3.InE3 F 2",
+      "ToeplitzCubeZeroE3.inE3_mul": "∀ (F : Type) [inst : Field F] (n k : ℕ), 1 ≤ k → ToeplitzCubeZeroE3.InE3 F n → ToeplitzCubeZeroE3.InE3 F (k * n)",
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": "∀ (F : Type) [inst : Field F] [IsAlgClosed F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n : ℕ), 3 ≤ n → ¬p ∣ n → ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n m : ℕ), n < p * m → 2 * p * m ≤ 2 * n + m → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.combMatrix F n m) ∧ ToeplitzCubeZeroE3.combMatrix F n m * ToeplitzCubeZeroE3.combMatrix F n m * ToeplitzCubeZeroE3.combMatrix F n m = 0",
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": "∀ (F : Type) [inst : Field F] (p : ℕ) [Fact (Nat.Prime p)] [CharP F p], 3 ≤ p → ∀ (n : ℕ), 2 * p * p ≤ n + p → ToeplitzCubeZeroE3.IsExoticToeplitz (ToeplitzCubeZeroE3.combMatrix F n (n / p + 1)) ∧ ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) * ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) * ToeplitzCubeZeroE3.combMatrix F n (n / p + 1) = 0 ∧ ToeplitzCubeZeroE3.InE3 F n",
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": "∀ (F : Type) [inst : Field F] [CharP F 3] (T : Matrix (Fin 3) (Fin 3) F), ToeplitzCubeZeroE3.IsToeplitz T → (∃ (k : ℕ), T ^ k = 0) → ToeplitzCubeZeroE3.IsInClass T",
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": "∀ (F : Type) [inst : Field F], 2 ≠ 0 → (∃ (i : F), i ^ 2 = -1) → ToeplitzCubeZeroE3.InE3 F 4"
+    },
+    "statement_sha256": {
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": "1076e43cd53a61f5ff62d8d91b4c5baba36fd811450c7512596de2e39ad41c41",
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": "372ae578144355cd8e2978571970665d75b6561aee251256ad02b0dfab4822e2",
+      "ToeplitzCubeZeroE3.not_inE3_prime": "660df89738d5ab69cae417eb0ba4eef46e1100d6d35d8f4554f516eac168587a",
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": "118d345b7b296207b57fa5bf9750a3cef1d7d0384458e39a83fa6ccebae84f7f",
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": "31b73112d7e90c78f42fde1ad6eea204243012b4763c150391874d0f8879a4f3",
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": "98091a96e1dd168b02c1a2c7899e41307d124883c9ece04faa81700ea640762e",
+      "ToeplitzCubeZeroE3.e3_existence_char_three": "32d784fb6f026cce3f6b875695ed65968ae430e3dc6d839c56a4965598b8683f",
+      "ToeplitzCubeZeroE3.theorem_R": "d7a9f4a68904f85d473f97c0fac1d6238ad1446eb12b72ec9b2a8afcf4f838e2",
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": "38d0ab25d2a4807be42aa93926442852c1d714c13c9cd8e226b7b09c4b5c322f",
+      "ToeplitzCubeZeroE3.prop_L0": "25e753b39d0c767f8f1040024d958f0307f7bcd4b6aa2085f8a19a18b657d1ed",
+      "ToeplitzCubeZeroE3.class_criterion": "0e64ee78187d06a490c084ac3ec7a284fab90050df740a717d4c4d927b02bdc5",
+      "ToeplitzCubeZeroE3.not_inE3_one_two": "86a0cacb638782707e0974ac7538ea63d7aa991e7170a38162bc39e985dbbc59",
+      "ToeplitzCubeZeroE3.inE3_mul": "a6e18ef5a29c21f871f08eea8a19b29d9347fcd60251919a7bb7ec56bcab9535",
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": "180a625327485e0afc7a826da16ff716fcef5632be18d1292b93202cb64a8fca",
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": "7b2f0e4cb6169a848455945e78ec53238c63c6b58e961d4218dfe21792ca872b",
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": "7b773049f76fb024edfd919725b95a596ef57ff5f773aae82d89b2ab3e2633f3",
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": "d20b6b454a6c61c887a8fe692531eb20401cfcb0f62966b1d4564a77bec7cb78",
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": "c4ec25372e72f7dddcdc99eb316099c1a147b5cf0f393fba081cb96e6a25f2d8"
+    },
+    "binders": {
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": 8,
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": 5,
+      "ToeplitzCubeZeroE3.not_inE3_prime": 5,
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": 6,
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": 3,
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": 11,
+      "ToeplitzCubeZeroE3.e3_existence_char_three": 4,
+      "ToeplitzCubeZeroE3.theorem_R": 5,
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": 10,
+      "ToeplitzCubeZeroE3.prop_L0": 7,
+      "ToeplitzCubeZeroE3.class_criterion": 5,
+      "ToeplitzCubeZeroE3.not_inE3_one_two": 2,
+      "ToeplitzCubeZeroE3.inE3_mul": 6,
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": 10,
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": 10,
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": 8,
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": 6,
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": 4
+    },
+    "witness_coverage": {
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": "required",
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": "required",
+      "ToeplitzCubeZeroE3.not_inE3_prime": "required",
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": "required",
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": "required",
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": "required",
+      "ToeplitzCubeZeroE3.e3_existence_char_three": "required",
+      "ToeplitzCubeZeroE3.theorem_R": "required",
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": "required",
+      "ToeplitzCubeZeroE3.prop_L0": "required",
+      "ToeplitzCubeZeroE3.class_criterion": "required",
+      "ToeplitzCubeZeroE3.not_inE3_one_two": "required",
+      "ToeplitzCubeZeroE3.inE3_mul": "required",
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": "required",
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": "required",
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": "required",
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": "required",
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": "required"
+    },
+    "nonvacuity": {
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (n : ℕ), True",
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (_ : CharP F 3) (n : ℕ), True",
+      "ToeplitzCubeZeroE3.not_inE3_prime": "∃ (F : Type) (inst : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p), True",
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": "∃ (F : Type) (inst : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p), True",
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": "∃ (F : Type) (inst : Field F) (_ : CharP F 3), True",
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (n : ℕ) (_ : 3 ≤ n) (_ : n ≠ p) (_ : n ≠ 2 * p), True",
+      "ToeplitzCubeZeroE3.e3_existence_char_three": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (_ : CharP F 3), True",
+      "ToeplitzCubeZeroE3.theorem_R": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : 5 ≤ p) (k : ℕ) (_ : 2 ≤ k), True",
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": "∃ (F : Type) (inst : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ m), True",
+      "ToeplitzCubeZeroE3.prop_L0": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p), True",
+      "ToeplitzCubeZeroE3.class_criterion": "∃ (F : Type) (inst : Field F) (m : ℕ) (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F) (_ : ToeplitzCubeZeroE3.IsToeplitz T), True",
+      "ToeplitzCubeZeroE3.not_inE3_one_two": "∃ (F : Type) (inst : Field F), True",
+      "ToeplitzCubeZeroE3.inE3_mul": "∃ (F : Type) (inst : Field F) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (_ : ToeplitzCubeZeroE3.InE3 F n), True",
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": "∃ (F : Type) (inst : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (_ : 3 ≤ n) (_ : ¬p ∣ n), True",
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": "∃ (F : Type) (inst : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (m : ℕ) (_ : n < p * m) (_ : 2 * p * m ≤ 2 * n + m), True",
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": "∃ (F : Type) (inst : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (_ : 2 * p * p ≤ n + p), True",
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": "∃ (F : Type) (inst : Field F) (_ : CharP F 3) (T : Matrix (Fin 3) (Fin 3) F) (_ : ToeplitzCubeZeroE3.IsToeplitz T) (_ : ∃ (k : ℕ), T ^ k = 0), True",
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": "∃ (F : Type) (inst : Field F) (_ : 2 ≠ 0) (_ : ∃ (i : F), i ^ 2 = -1), True"
+    },
+    "witnesses": {
+      "ToeplitzCubeZeroE3.class_criterion": [
+        "ToeplitzCubeZeroE3.Sanity.witness_class_criterion"
+      ],
+      "ToeplitzCubeZeroE3.combMatrix_exotic_cube_zero": [
+        "ToeplitzCubeZeroE3.Sanity.witness_combMatrix_exotic_cube_zero"
+      ],
+      "ToeplitzCubeZeroE3.e3_existence_char_three": [
+        "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_char_three"
+      ],
+      "ToeplitzCubeZeroE3.e3_existence_ge_five": [
+        "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_ge_five"
+      ],
+      "ToeplitzCubeZeroE3.e3_spectrum_char_three": [
+        "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_char_three"
+      ],
+      "ToeplitzCubeZeroE3.e3_spectrum_ge_five": [
+        "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_ge_five"
+      ],
+      "ToeplitzCubeZeroE3.inE3_four_of_exists_sq_neg_one": [
+        "ToeplitzCubeZeroE3.Sanity.witness_inE3_four_of_exists_sq_neg_one"
+      ],
+      "ToeplitzCubeZeroE3.inE3_mul": [
+        "ToeplitzCubeZeroE3.Sanity.witness_inE3_mul"
+      ],
+      "ToeplitzCubeZeroE3.inE3_of_comb_ge": [
+        "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_comb_ge"
+      ],
+      "ToeplitzCubeZeroE3.inE3_of_not_dvd": [
+        "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_not_dvd"
+      ],
+      "ToeplitzCubeZeroE3.inE3_prime_pow_mul": [
+        "ToeplitzCubeZeroE3.Sanity.witness_inE3_prime_pow_mul"
+      ],
+      "ToeplitzCubeZeroE3.nilpotent_three_inClass_char_three": [
+        "ToeplitzCubeZeroE3.Sanity.witness_nilpotent_three_inClass_char_three"
+      ],
+      "ToeplitzCubeZeroE3.not_inE3_nine_char_three": [
+        "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_nine_char_three"
+      ],
+      "ToeplitzCubeZeroE3.not_inE3_one_two": [
+        "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_one_two"
+      ],
+      "ToeplitzCubeZeroE3.not_inE3_prime": [
+        "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_prime"
+      ],
+      "ToeplitzCubeZeroE3.not_inE3_two_mul_prime": [
+        "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_two_mul_prime"
+      ],
+      "ToeplitzCubeZeroE3.prop_L0": [
+        "ToeplitzCubeZeroE3.Sanity.witness_prop_L0"
+      ],
+      "ToeplitzCubeZeroE3.theorem_R": [
+        "ToeplitzCubeZeroE3.Sanity.witness_theorem_R"
+      ]
+    },
+    "surface": [
+      "ToeplitzCubeZeroE3.InE3",
+      "ToeplitzCubeZeroE3.IsExoticToeplitz",
+      "ToeplitzCubeZeroE3.IsInClass",
+      "ToeplitzCubeZeroE3.IsToeplitz",
+      "ToeplitzCubeZeroE3.theoremRMatrix",
+      "ToeplitzCubeZeroE3.theoremRSymbol",
+      "ToeplitzCubeZeroE3.alphaBetaMatrix",
+      "ToeplitzCubeZeroE3.combMatrix"
+    ],
+    "domain_model_surface": [
+      "ToeplitzCubeZeroE3.InE3",
+      "ToeplitzCubeZeroE3.IsExoticToeplitz",
+      "ToeplitzCubeZeroE3.IsInClass",
+      "ToeplitzCubeZeroE3.IsToeplitz",
+      "ToeplitzCubeZeroE3.theoremRMatrix",
+      "ToeplitzCubeZeroE3.theoremRSymbol",
+      "ToeplitzCubeZeroE3.alphaBetaMatrix",
+      "ToeplitzCubeZeroE3.combMatrix"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ToeplitzCubeZeroE3.inE3_of_comb_ge",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_nine_char_three",
+        "statement": "∃ (F : Type) (x : Field F) (_ : CharP F 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_prop_L0",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsInClass",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive",
+          "ToeplitzCubeZeroE3.Sanity.T0_mod5"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.not_isInClass_T0_mod5",
+        "statement": "¬ToeplitzCubeZeroE3.IsInClass ToeplitzCubeZeroE3.Sanity.T0_mod5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.InE3"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.not_inE3_three_mod3",
+        "statement": "¬ToeplitzCubeZeroE3.InE3 (ZMod 3) 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.factPrimeFive",
+        "statement": "Fact (Nat.Prime 5)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsToeplitz"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_nilpotent_three_inClass_char_three",
+        "statement": "∃ (F : Type) (x : Field F) (_ : CharP F 3) (T : Matrix (Fin 3) (Fin 3) F) (_ : ToeplitzCubeZeroE3.IsToeplitz T) (_ : ∃ (k : ℕ), T ^ k = 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.InE3",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.inE3_three_mod5",
+        "statement": "ToeplitzCubeZeroE3.InE3 (ZMod 5) 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.theoremRMatrix",
+          "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_1",
+          "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_2",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0",
+        "statement": "ToeplitzCubeZeroE3.theoremRMatrix 5 2 ⟨5, ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_1⟩ ⟨0, ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_2⟩ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.theoremRSymbol",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_5",
+        "statement": "ToeplitzCubeZeroE3.theoremRSymbol 5 25 5 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_ge_five",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (n : ℕ) (_ : 3 ≤ n) (_ : n ≠ p) (_ : n ≠ 2 * p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_e3_existence_char_three",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (_ : CharP F 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsExoticToeplitz",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive",
+          "ToeplitzCubeZeroE3.Sanity.T0_mod5"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.isExoticToeplitz_T0_mod5",
+        "statement": "ToeplitzCubeZeroE3.IsExoticToeplitz ToeplitzCubeZeroE3.Sanity.T0_mod5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.theoremRSymbol",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_10_ne_one",
+        "statement": "ToeplitzCubeZeroE3.theoremRSymbol 5 25 10 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_theorem_R",
+        "statement": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : 5 ≤ p) (k : ℕ) (_ : 2 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_two_mul_prime",
+        "statement": "∃ (F : Type) (x : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.InE3"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_inE3_mul",
+        "statement": "∃ (F : Type) (x : Field F) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (_ : ToeplitzCubeZeroE3.InE3 F n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_not_dvd",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (_ : 3 ≤ n) (_ : ¬p ∣ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsToeplitz",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.not_isToeplitz_diag",
+        "statement": "¬ToeplitzCubeZeroE3.IsToeplitz ![![1, 0], ![0, 0]]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsInClass",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.isInClass_zero_mod5",
+        "statement": "ToeplitzCubeZeroE3.IsInClass 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_inE3_of_comb_ge",
+        "statement": "∃ (F : Type) (x : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (_ : 2 * p * p ≤ n + p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_prime",
+        "statement": "∃ (F : Type) (x : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_not_inE3_one_two",
+        "statement": "∃ (F : Type) (x : Field F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsToeplitz"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_class_criterion",
+        "statement": "∃ (F : Type) (x : Field F) (m : ℕ) (T : Matrix (Fin (m + 1)) (Fin (m + 1)) F) (_ : ToeplitzCubeZeroE3.IsToeplitz T), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsToeplitz",
+          "ToeplitzCubeZeroE3.Sanity.T0_mod5"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.isToeplitz_T0_mod5",
+        "statement": "ToeplitzCubeZeroE3.IsToeplitz ToeplitzCubeZeroE3.Sanity.T0_mod5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_inE3_prime_pow_mul",
+        "statement": "∃ (F : Type) (x : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (k : ℕ) (m : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.combMatrix"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_00_ne_one",
+        "statement": "ToeplitzCubeZeroE3.combMatrix (ZMod 3) 5 2 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.IsExoticToeplitz",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.not_isExoticToeplitz_zero_mod5",
+        "statement": "¬ToeplitzCubeZeroE3.IsExoticToeplitz 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.alphaBetaMatrix",
+          "ToeplitzCubeZeroE3.Sanity.T0_mod5",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00_ne_zero",
+        "statement": "ToeplitzCubeZeroE3.alphaBetaMatrix ToeplitzCubeZeroE3.Sanity.T0_mod5 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_char_three",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (_ : CharP F 3) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ToeplitzCubeZeroE3.theoremRMatrix",
+          "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_10_0_ne_one._proof_1",
+          "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_2",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_10_0_ne_one",
+        "statement": "ToeplitzCubeZeroE3.theoremRMatrix 5 2 ⟨10, ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_10_0_ne_one._proof_1⟩ ⟨0, ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0._proof_2⟩ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.combMatrix"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_01",
+        "statement": "ToeplitzCubeZeroE3.combMatrix (ZMod 3) 5 2 0 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_e3_spectrum_ge_five",
+        "statement": "∃ (F : Type) (x : Field F) (_ : IsAlgClosed F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 5 ≤ p) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_combMatrix_exotic_cube_zero",
+        "statement": "∃ (F : Type) (x : Field F) (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : CharP F p) (_ : 3 ≤ p) (n : ℕ) (m : ℕ) (_ : n < p * m) (_ : 2 * p * m ≤ 2 * n + m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ToeplitzCubeZeroE3.alphaBetaMatrix",
+          "ToeplitzCubeZeroE3.Sanity.T0_mod5",
+          "ToeplitzCubeZeroE3.Sanity.factPrimeFive"
+        ],
+        "name": "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00",
+        "statement": "ToeplitzCubeZeroE3.alphaBetaMatrix ToeplitzCubeZeroE3.Sanity.T0_mod5 0 0 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ToeplitzCubeZeroE3.Sanity.witness_inE3_four_of_exists_sq_neg_one",
+        "statement": "∃ (F : Type) (x : Field F) (_ : 2 ≠ 0) (_ : ∃ (i : F), i ^ 2 = -1), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00",
+        "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_01",
+        "ToeplitzCubeZeroE3.Sanity.inE3_three_mod5",
+        "ToeplitzCubeZeroE3.Sanity.isExoticToeplitz_T0_mod5",
+        "ToeplitzCubeZeroE3.Sanity.isInClass_zero_mod5",
+        "ToeplitzCubeZeroE3.Sanity.isToeplitz_T0_mod5",
+        "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_5_0",
+        "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_5"
+      ],
+      "negative": [
+        "ToeplitzCubeZeroE3.Sanity.alphaBetaMatrix_T0_mod5_00_ne_zero",
+        "ToeplitzCubeZeroE3.Sanity.combMatrix_5_2_00_ne_one",
+        "ToeplitzCubeZeroE3.Sanity.not_inE3_three_mod3",
+        "ToeplitzCubeZeroE3.Sanity.not_isExoticToeplitz_zero_mod5",
+        "ToeplitzCubeZeroE3.Sanity.not_isInClass_T0_mod5",
+        "ToeplitzCubeZeroE3.Sanity.not_isToeplitz_diag",
+        "ToeplitzCubeZeroE3.Sanity.theoremRMatrix_5_2_10_0_ne_one",
+        "ToeplitzCubeZeroE3.Sanity.theoremRSymbol_5_25_10_ne_one"
+      ]
+    }
+  }
+}
