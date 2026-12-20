@@ -16,7 +16,7 @@ An $n \times n$ matrix $T$ over a field $F$ is **Toeplitz** (`IsToeplitz`) if $T
 4. `inE3_of_not_dvd` — rank-two families: for algebraically closed `F` of odd prime char `p`, `n ≥ 3` and `p ∤ n` imply `n ∈ E3(F)`.
 5. `combMatrix_exotic_cube_zero` — over any field of odd prime char `p`, the comb matrix `W(n, m)` is exotic with `W^3 = 0` whenever `n < p * m` and `2 * p * m ≤ 2 * n + m`.
 6. `inE3_of_comb_ge` — cofinite threshold, over any field of odd prime char `p`: for `2 * p * p ≤ n + p`, `W(n, ⌊n / p⌋ + 1)` gives `n ∈ E3(F)`.
-7. `nilpotent_three_inClass_char_three` — in char `3`, every nilpotent `3 × 3` Toeplitz matrix lies in a class (`3 ∉ E3(F)`).
+7. `nilpotent_three_inClass_char_three` — in char `3`, every nilpotent `3 × 3` Toeplitz matrix lies in a class (yielding `3 ∉ E3(F)` via `not_inE3_three_char_three` / `not_inE3_prime`).
 8. `inE3_four_of_exists_sq_neg_one` — in char `≠ 2`, if `-1` is a square in `F`, then `4 ∈ E3(F)`.
 9. `prop_L0` — Proposition L0 (a)–(c) for an algebraically closed field `F` of odd prime char `p ≥ 3`: (a) `n ∈ E3(F)` for every `n ≥ 3` with `p ∤ n` and every `n ≥ 1` with `p ∣ n` outside `{p, 2p, p^2}`, while `1, 2 ∉ E3(F)` (leaving at most `p`, `2p`, and `p^2` as candidate holes among `n ≥ 3`); (b) for `p ≥ 5`, `3, 4 ∈ E3(F)`; (c) for `p = 3`, `3 ∉ E3(F)` and `4, 5 ∈ E3(F)`.
 10. `theorem_R` — explicit exotic cube-zero `p^k × p^k` Toeplitz matrix over `ZMod p` for prime `p ≥ 5` and `k ≥ 2`.

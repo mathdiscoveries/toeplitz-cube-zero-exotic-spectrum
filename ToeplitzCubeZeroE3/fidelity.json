@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "ToeplitzCubeZeroE3",
   "spec_module": "Challenge",
-  "sources_sha256": "8293b814484cd94af36825e76fcac3d3f8652d1b35c4f92109f31844be3e6f07",
+  "sources_sha256": "44c57c1d461c3e6657f50cef5f4ef9573955fe4cfdccefad0251402054114629",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",

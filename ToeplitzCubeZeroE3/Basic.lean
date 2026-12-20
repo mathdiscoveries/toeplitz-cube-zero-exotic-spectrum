@@ -24,7 +24,7 @@ Proves:
 - Class criterion (`class_criterion`: `IsInClass T ↔ IsToeplitz (T * T) ↔ rank [α; β] ≤ 1`)
 - Small-size exclusions (`not_inE3_one_two`)
 - Closure under multiples (`inE3_mul`, Lemma F4)
-- Characteristic 3 size-3 exclusion (`nilpotent_three_inClass_char_three`, Theorem N3(b))
+- Characteristic 3 size-3 class containment (`nilpotent_three_inClass_char_three`, Theorem N3(b); yielding `3 ∉ E3(F)` via `not_inE3_three_char_three`)
 - Characteristic ≥ 5 size-3 witness (`inE3_three_ge_five`)
 - Size-4 existence when `-1` is a square in char `≠ 2` (`inE3_four_of_exists_sq_neg_one`,
   Theorem C4(b) existence direction)
@@ -520,7 +520,8 @@ theorem nilpotent_cube_zero_of_fin_three {F : Type} [Field F]
   simpa [pow_succ, pow_zero, one_mul, mul_assoc] using hT3
 
 /-- **Claim 0 (Theorem N3(b)):** In characteristic `3`, every nilpotent `3 × 3` Toeplitz matrix
-lies in a class; in particular `3 ∉ E3(F)`. -/
+lies in a class (`IsInClass T`, yielding `3 ∉ E3(F)` via `not_inE3_three_char_three` /
+`not_inE3_prime`). -/
 theorem nilpotent_three_inClass_char_three
     (F : Type) [Field F] [CharP F 3]
     (T : Matrix (Fin 3) (Fin 3) F) (hT : IsToeplitz T) (hnil : ∃ k : ℕ, T ^ k = 0) :

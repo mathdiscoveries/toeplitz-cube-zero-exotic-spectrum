@@ -199,7 +199,8 @@ theorem inE3_of_comb_ge
   sorry
 
 /-- **Claim 0 (Theorem N3(b)):** In characteristic `3`, every nilpotent `3 × 3` Toeplitz matrix
-lies in a class; in particular `3 ∉ E3(F)`. -/
+lies in a class (`IsInClass T`, yielding `3 ∉ E3(F)` via `not_inE3_three_char_three` /
+`not_inE3_prime`). -/
 theorem nilpotent_three_inClass_char_three
     (F : Type) [Field F] [CharP F 3]
     (T : Matrix (Fin 3) (Fin 3) F) (hT : IsToeplitz T) (hnil : ∃ k : ℕ, T ^ k = 0) :
