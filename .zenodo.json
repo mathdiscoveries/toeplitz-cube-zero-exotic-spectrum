@@ -18,6 +18,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25489316",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum",
       "relation": "isSupplementTo",
       "scheme": "url"
