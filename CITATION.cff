@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: Apache-2.0
 url: "https://mathdiscoveries.org/results/toeplitz-cube-zero-exotic-spectrum"
+repository-code: "https://github.com/mathdiscoveries/toeplitz-cube-zero-exotic-spectrum"
 abstract: >-
   Standalone Lean 4 (v4.35.0) and Mathlib (v4.35.0) formalization of the
   exotic cube-zero Toeplitz spectrum E3(F), the set of sizes n admitting an
